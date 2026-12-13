@@ -1,0 +1,189 @@
+[
+  {
+    "slug": "automl/Drift-Resilient_TabPFN",
+    "url": "https://github.com/automl/Drift-Resilient_TabPFN",
+    "stars": 32,
+    "stars_human": "32",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2411.10634",
+    "paper_name": "Drift-Resilient TabPFN",
+    "paper_url": "https://arxiv.org/abs/2411.10634",
+    "description": "Pretrains TabPFN on synthetic temporal shifts for zero-shot in-context adaptation without parameter updates."
+  },
+  {
+    "slug": "LAMDA-Tabular/Tabular-Temporal-Modulation",
+    "url": "https://github.com/LAMDA-Tabular/Tabular-Temporal-Modulation",
+    "stars": 16,
+    "stars_human": "16",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2512.03678",
+    "paper_name": "Feature-aware Modulation",
+    "paper_url": "https://arxiv.org/abs/2512.03678",
+    "description": "Modulates tabular representations at the feature level to track temporal shifts across sequential tables."
+  },
+  {
+    "slug": "LAMDA-Tabular/Tabular-Temporal-Shift",
+    "url": "https://github.com/LAMDA-Tabular/Tabular-Temporal-Shift",
+    "stars": 15,
+    "stars_human": "15",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2502.20260",
+    "paper_name": "Limits of Deep Tabular Methods with Temporal Shift",
+    "paper_url": "https://arxiv.org/abs/2502.20260",
+    "description": "Evaluates deep tabular models and TFMs under temporal shift and documents degradation relative to tree baselines."
+  },
+  {
+    "slug": "morcellinus/CURE-ICML-FMSD",
+    "url": "https://github.com/morcellinus/CURE-ICML-FMSD",
+    "stars": 7,
+    "stars_human": "7",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2606.18677",
+    "paper_name": "CURE",
+    "paper_url": "https://arxiv.org/abs/2606.18677",
+    "description": "Manages fixed-size context windows for TFMs operating on nonstationary data streams."
+  },
+  {
+    "slug": "zjiaqi725/FLAIR",
+    "url": "https://github.com/zjiaqi725/FLAIR",
+    "stars": 6,
+    "stars_human": "6",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2505.04404",
+    "paper_name": "FLAIR",
+    "paper_url": "https://arxiv.org/abs/2505.04404",
+    "description": "Applies in-context adaptation to handle concept drift in learned database components over changing workloads."
+  },
+  {
+    "slug": "eduardovlb/CaDrift",
+    "url": "https://github.com/eduardovlb/CaDrift",
+    "stars": 3,
+    "stars_human": "3",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2602.20329",
+    "paper_name": "CaDrift",
+    "paper_url": "https://arxiv.org/abs/2602.20329",
+    "description": "Generates synthetic drifting data streams from time-dependent structural causal models for benchmarking."
+  },
+  {
+    "slug": "PriorLabs/TabPFN",
+    "url": "https://github.com/PriorLabs/TabPFN",
+    "stars": 8627,
+    "stars_human": "8.6k",
+    "category": "Tabular Foundation Models & Benchmarks",
+    "paper_key": null,
+    "paper_name": "",
+    "paper_url": "",
+    "description": "Prior-data fitted network for zero-shot tabular classification and regression, used as the primary backbone across streaming TFM studies."
+  },
+  {
+    "slug": "soda-inria/tabicl",
+    "url": "https://github.com/soda-inria/tabicl",
+    "stars": 1547,
+    "stars_human": "1.5k",
+    "category": "Tabular Foundation Models & Benchmarks",
+    "paper_key": null,
+    "paper_name": "",
+    "paper_url": "",
+    "description": "Open tabular foundation model (TabICL / TabICLv2) for scalable in-context learning on large tables and distilled streaming pipelines."
+  },
+  {
+    "slug": "LAMDA-Tabular/TALENT",
+    "url": "https://github.com/LAMDA-Tabular/TALENT",
+    "stars": 873,
+    "stars_human": "873",
+    "category": "Tabular Foundation Models & Benchmarks",
+    "paper_key": null,
+    "paper_name": "",
+    "paper_url": "",
+    "description": "Tabular deep learning toolkit and benchmark covering 35+ deep models, TFMs, and temporal-shift evaluation utilities."
+  },
+  {
+    "slug": "PriorLabs/tabpfn-time-series",
+    "url": "https://github.com/PriorLabs/tabpfn-time-series",
+    "stars": 484,
+    "stars_human": "484",
+    "category": "Tabular Foundation Models & Benchmarks",
+    "paper_key": null,
+    "paper_name": "",
+    "paper_url": "",
+    "description": "Zero-shot time-series forecasting built on TabPFN via tabular feature representations."
+  },
+  {
+    "slug": "autogluon/tabarena",
+    "url": "https://github.com/autogluon/tabarena",
+    "stars": 385,
+    "stars_human": "385",
+    "category": "Tabular Foundation Models & Benchmarks",
+    "paper_key": null,
+    "paper_name": "",
+    "paper_url": "",
+    "description": "Living benchmark for tabular machine learning comparing TFMs, gradient-boosted trees, and neural baselines."
+  },
+  {
+    "slug": "PriorLabs/tabpfn-extensions",
+    "url": "https://github.com/PriorLabs/tabpfn-extensions",
+    "stars": 349,
+    "stars_human": "349",
+    "category": "Tabular Foundation Models & Benchmarks",
+    "paper_key": null,
+    "paper_name": "",
+    "paper_url": "",
+    "description": "Community extensions for TabPFN including post-hoc ensembling, interpretability, and adaptation utilities."
+  },
+  {
+    "slug": "layer6ai-labs/TabDPT-inference",
+    "url": "https://github.com/layer6ai-labs/TabDPT-inference",
+    "stars": 132,
+    "stars_human": "132",
+    "category": "Tabular Foundation Models & Benchmarks",
+    "paper_key": null,
+    "paper_name": "",
+    "paper_url": "",
+    "description": "Inference code for TabDPT, a tabular foundation model pretrained with retrieval-based in-context learning on real data."
+  },
+  {
+    "slug": "yandex-research/tabred",
+    "url": "https://github.com/yandex-research/tabred",
+    "stars": 100,
+    "stars_human": "100",
+    "category": "Tabular Foundation Models & Benchmarks",
+    "paper_key": null,
+    "paper_name": "",
+    "paper_url": "",
+    "description": "Industry-grade tabular benchmark (ICLR 2025) featuring time-based splits to evaluate temporal distribution shift."
+  },
+  {
+    "slug": "online-ml/river",
+    "url": "https://github.com/online-ml/river",
+    "stars": 6149,
+    "stars_human": "6.1k",
+    "category": "Streaming ML & Concept Drift Frameworks",
+    "paper_key": null,
+    "paper_name": "",
+    "paper_url": "",
+    "description": "Python library for online machine learning, concept drift detectors (ADWIN, KSWIN, Page-Hinkley), and prequential evaluation."
+  },
+  {
+    "slug": "Waikato/moa",
+    "url": "https://github.com/Waikato/moa",
+    "stars": 671,
+    "stars_human": "671",
+    "category": "Streaming ML & Concept Drift Frameworks",
+    "paper_key": null,
+    "paper_name": "",
+    "paper_url": "",
+    "description": "Massive Online Analysis framework in Java for evolving data stream mining, drift generators, and prequential benchmarks."
+  },
+  {
+    "slug": "adaptive-machine-learning/CapyMOA",
+    "url": "https://github.com/adaptive-machine-learning/CapyMOA",
+    "stars": 154,
+    "stars_human": "154",
+    "category": "Streaming ML & Concept Drift Frameworks",
+    "paper_key": null,
+    "paper_name": "",
+    "paper_url": "",
+    "description": "Python streaming ML library wrapping MOA and PyTorch models for prequential evaluation, drift handling, and continual stream learning."
+  }
+]
