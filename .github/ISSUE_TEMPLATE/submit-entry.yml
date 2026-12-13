@@ -1,0 +1,57 @@
+name: Submit Paper or Repository
+description: Propose a streaming TFM paper, implementation, benchmark, or framework to add to the list.
+title: "[Entry] "
+labels: ["submission"]
+body:
+  - type: dropdown
+    id: entry-type
+    attributes:
+      label: Entry type
+      options:
+        - Research paper
+        - Official paper implementation
+        - Streaming ML or TFM framework
+        - Dataset or stream benchmark
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Title or repository name
+      placeholder: "e.g., Paper title or owner/repo"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Primary URL (arXiv, DOI, or GitHub)
+      placeholder: "https://arxiv.org/abs/... or https://github.com/..."
+    validations:
+      required: true
+  - type: input
+    id: code-url
+    attributes:
+      label: Official code repository (optional, for papers)
+      placeholder: "https://github.com/owner/repo"
+    validations:
+      required: false
+  - type: dropdown
+    id: section
+    attributes:
+      label: Target section
+      options:
+        - Streaming Adaptation & Bounded Context
+        - Concept Drift, Recurring Drift & Continual Learning
+        - Distillation & Deployment Under Drift
+        - Benchmarks, Generators & Theory
+        - Open-Source Repositories
+        - Datasets & Stream Benchmarks
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: One-sentence factual summary
+      description: State what the method, library, or benchmark does without promotional language.
+    validations:
+      required: true

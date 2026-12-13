@@ -12,6 +12,9 @@
 
 A weekly-updated bibliography of research on **Tabular Foundation Models (TFMs)** and **tabular in-context learning** under streaming data, concept drift, temporal distribution shift, and bounded context budgets. Papers within each section are ordered by OpenAlex citation count, and open-source repositories are ordered by GitHub stars.
 
+> [!NOTE]
+> Frozen tabular foundation models adapt through in-context examples rather than gradient updates, which creates distinct failure modes on continuous streams: fixed context budgets, per-step prequential latency, and silent degradation under concept drift. Each paper row below labels its publication venue or `Preprint` status so readers can inspect evidence maturity directly.
+
 ## Contents
 
 - [Papers](#papers)
@@ -23,8 +26,9 @@ A weekly-updated bibliography of research on **Tabular Foundation Models (TFMs)*
   - [Paper Implementations](#paper-implementations)
   - [Tabular Foundation Models & Benchmarks](#tabular-foundation-models--benchmarks)
   - [Streaming ML & Concept Drift Frameworks](#streaming-ml--concept-drift-frameworks)
+- [Datasets & Stream Benchmarks](#datasets--stream-benchmarks) (5)
 - [Scope and Inclusion Criteria](#scope-and-inclusion-criteria)
-- [Data Files and Citation](#data-files-and-citation)
+- [Data Files](#data-files)
 - [Weekly Updates](#weekly-updates)
 - [Contributing](#contributing)
 
@@ -35,12 +39,12 @@ A weekly-updated bibliography of research on **Tabular Foundation Models (TFMs)*
 | Paper | Authors | Focus | Links | Year | Cites |
 | :--- | :--- | :--- | :--- | :---: | :---: |
 | **In-context Learning of Evolving Data Streams with Tabular Foundational Models** (*ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)*) | Afonso Lourenço et al. | Uses a dual-buffer FIFO context policy for in-context learning on evolving data streams. | [arXiv](https://arxiv.org/abs/2502.16840) · [PDF](https://arxiv.org/pdf/2502.16840) | ![2026](https://img.shields.io/badge/2026-111827?style=flat-square) | ![cites 19](https://img.shields.io/badge/cites-19-0F766E?style=flat-square&labelColor=111827) |
-| **Bounded Context Management for Tabular Foundation Models on Stream Learning** | Lee, Jinmo et al. | Manages fixed-size context windows for TFMs operating on nonstationary data streams. | [arXiv](https://arxiv.org/abs/2606.18677) · [PDF](https://arxiv.org/pdf/2606.18677) · [Code](https://github.com/morcellinus/CURE-ICML-FMSD) | ![2026](https://img.shields.io/badge/2026-111827?style=flat-square) | ![cites 3](https://img.shields.io/badge/cites-3-0F766E?style=flat-square&labelColor=111827) |
-| **CRUMB: Efficient Prior Fitted Network Inference via Distributionally Matched Context Batching** | Jamie Heredge et al. | Selects distributionally matched context batches to align support sets with shifting streams. | [arXiv](https://arxiv.org/abs/2606.11473) · [PDF](https://arxiv.org/pdf/2606.11473) | ![2026](https://img.shields.io/badge/2026-111827?style=flat-square) | ![cites 3](https://img.shields.io/badge/cites-3-0F766E?style=flat-square&labelColor=111827) |
-| **Streaming Hierarchical Inference with Tabular Foundation Models** | Vítor Crista et al. | Introduces hierarchical streaming inference to scale TFMs across continuous streams. | [arXiv](https://arxiv.org/abs/2609.07956) · [PDF](https://arxiv.org/pdf/2609.07956) | ![2026](https://img.shields.io/badge/2026-111827?style=flat-square) | ![cites 1](https://img.shields.io/badge/cites-1-0F766E?style=flat-square&labelColor=111827) |
+| **Bounded Context Management for Tabular Foundation Models on Stream Learning** (*Preprint*) | Lee, Jinmo et al. | Manages fixed-size context windows for TFMs operating on nonstationary data streams. | [arXiv](https://arxiv.org/abs/2606.18677) · [PDF](https://arxiv.org/pdf/2606.18677) · [Code](https://github.com/morcellinus/CURE-ICML-FMSD) | ![2026](https://img.shields.io/badge/2026-111827?style=flat-square) | ![cites 3](https://img.shields.io/badge/cites-3-0F766E?style=flat-square&labelColor=111827) |
+| **CRUMB: Efficient Prior Fitted Network Inference via Distributionally Matched Context Batching** (*Preprint*) | Jamie Heredge et al. | Selects distributionally matched context batches to align support sets with shifting streams. | [arXiv](https://arxiv.org/abs/2606.11473) · [PDF](https://arxiv.org/pdf/2606.11473) | ![2026](https://img.shields.io/badge/2026-111827?style=flat-square) | ![cites 3](https://img.shields.io/badge/cites-3-0F766E?style=flat-square&labelColor=111827) |
+| **Streaming Hierarchical Inference with Tabular Foundation Models** (*Preprint*) | Vítor Crista et al. | Introduces hierarchical streaming inference to scale TFMs across continuous streams. | [arXiv](https://arxiv.org/abs/2609.07956) · [PDF](https://arxiv.org/pdf/2609.07956) | ![2026](https://img.shields.io/badge/2026-111827?style=flat-square) | ![cites 1](https://img.shields.io/badge/cites-1-0F766E?style=flat-square&labelColor=111827) |
 | **Manifold-Aligned In-Context Learning: Hybrid Retrieval-Augmented Tabular Foundation Models for Ambient Intelligence** (*IEEE Internet of Things Journal*) | Baobing Zhang et al. | Combines a recent temporal anchor with NCA manifold retrieval under a fixed context budget on ambient-sensor streams. | [DOI](https://doi.org/10.1109/jiot.2026.3720795) · [PDF](https://patrick.holthaus.info/publications/Zhang2026b.pdf) | ![2026](https://img.shields.io/badge/2026-111827?style=flat-square) | ![cites 0](https://img.shields.io/badge/cites-0-374151?style=flat-square&labelColor=111827) |
-| **Rethinking Tabular Foundation Models On Data Streams** | Nilesh Verma et al. | Evaluates TFMs under prequential streaming protocols and identifies latency and adaptation bottlenecks. | [arXiv](https://arxiv.org/abs/2610.05352) · [PDF](https://arxiv.org/pdf/2610.05352) | ![2026](https://img.shields.io/badge/2026-111827?style=flat-square) | ![cites 0](https://img.shields.io/badge/cites-0-374151?style=flat-square&labelColor=111827) |
-| **Sparse Adaptation for In-Context Learning on Data Streams** | J. Neves et al. | Reuses KV-caches between drift events and triggers class-proportional refits via prequential error and online micro-clustering. | [arXiv](https://arxiv.org/abs/2611.33325) · [PDF](https://arxiv.org/pdf/2611.33325) | ![2026](https://img.shields.io/badge/2026-111827?style=flat-square) | ![cites 0](https://img.shields.io/badge/cites-0-374151?style=flat-square&labelColor=111827) |
+| **Rethinking Tabular Foundation Models On Data Streams** (*Preprint*) | Nilesh Verma et al. | Evaluates TFMs under prequential streaming protocols and identifies latency and adaptation bottlenecks. | [arXiv](https://arxiv.org/abs/2610.05352) · [PDF](https://arxiv.org/pdf/2610.05352) | ![2026](https://img.shields.io/badge/2026-111827?style=flat-square) | ![cites 0](https://img.shields.io/badge/cites-0-374151?style=flat-square&labelColor=111827) |
+| **Sparse Adaptation for In-Context Learning on Data Streams** (*Preprint*) | J. Neves et al. | Reuses KV-caches between drift events and triggers class-proportional refits via prequential error and online micro-clustering. | [arXiv](https://arxiv.org/abs/2611.33325) · [PDF](https://arxiv.org/pdf/2611.33325) | ![2026](https://img.shields.io/badge/2026-111827?style=flat-square) | ![cites 0](https://img.shields.io/badge/cites-0-374151?style=flat-square&labelColor=111827) |
 
 ### Concept Drift, Recurring Drift & Continual Learning
 
@@ -50,8 +54,8 @@ A weekly-updated bibliography of research on **Tabular Foundation Models (TFMs)*
 | **Bridging Streaming Continual Learning via In-Context Large Tabular Models** (*CEUR Workshop Proceedings*) | Afonso Lourenço et al. | Applies in-context learning with large tabular models to streaming continual learning without gradient updates. | [arXiv](https://arxiv.org/abs/2512.11668) · [PDF](https://arxiv.org/pdf/2512.11668) | ![2026](https://img.shields.io/badge/2026-111827?style=flat-square) | ![cites 9](https://img.shields.io/badge/cites-9-0F766E?style=flat-square&labelColor=111827) |
 | **In-Context Adaptation to Concept Drift for Learned Database Operations** (*International Conference on Machine Learning*) | Jiaqi Zhu et al. | Applies in-context adaptation to handle concept drift in learned database components over changing workloads. | [arXiv](https://arxiv.org/abs/2505.04404) · [PDF](https://arxiv.org/pdf/2505.04404) · [Code](https://github.com/zjiaqi725/FLAIR) | ![2025](https://img.shields.io/badge/2025-111827?style=flat-square) | ![cites 8](https://img.shields.io/badge/cites-8-0F766E?style=flat-square&labelColor=111827) |
 | **Feature-aware Modulation for Learning from Temporal Tabular Data** (*NeurIPS*) | Hao-Run Cai, Han-Jia Ye | Modulates tabular representations at the feature level to track temporal shifts across sequential tables. | [arXiv](https://arxiv.org/abs/2512.03678) · [PDF](https://arxiv.org/pdf/2512.03678) · [Code](https://github.com/LAMDA-Tabular/Tabular-Temporal-Modulation) | ![2025](https://img.shields.io/badge/2025-111827?style=flat-square) | ![cites 7](https://img.shields.io/badge/cites-7-0F766E?style=flat-square&labelColor=111827) |
-| **Recall or Relearn? A Mixture of In-Context Experts for Recurring Concept Drift** | Zhangkai Wu et al. | Uses a mixture of in-context experts to detect recurring concept drift and reuse prior context memories. | [arXiv](https://arxiv.org/abs/2610.36585) · [PDF](https://arxiv.org/pdf/2610.36585) | ![2026](https://img.shields.io/badge/2026-111827?style=flat-square) | ![cites 1](https://img.shields.io/badge/cites-1-0F766E?style=flat-square&labelColor=111827) |
-| **NOMADD: Numerical Optimization of Models Adapting to Data Drift** | Swapn Shah, Keith Burghardt | Formulates numerical optimization procedures for adapting tabular models under data drift. | [arXiv](https://arxiv.org/abs/2608.02845) · [PDF](https://arxiv.org/pdf/2608.02845) | ![2026](https://img.shields.io/badge/2026-111827?style=flat-square) | ![cites 0](https://img.shields.io/badge/cites-0-374151?style=flat-square&labelColor=111827) |
+| **Recall or Relearn? A Mixture of In-Context Experts for Recurring Concept Drift** (*Preprint*) | Zhangkai Wu et al. | Uses a mixture of in-context experts to detect recurring concept drift and reuse prior context memories. | [arXiv](https://arxiv.org/abs/2610.36585) · [PDF](https://arxiv.org/pdf/2610.36585) | ![2026](https://img.shields.io/badge/2026-111827?style=flat-square) | ![cites 1](https://img.shields.io/badge/cites-1-0F766E?style=flat-square&labelColor=111827) |
+| **NOMADD: Numerical Optimization of Models Adapting to Data Drift** (*Preprint*) | Swapn Shah, Keith Burghardt | Formulates numerical optimization procedures for adapting tabular models under data drift. | [arXiv](https://arxiv.org/abs/2608.02845) · [PDF](https://arxiv.org/pdf/2608.02845) | ![2026](https://img.shields.io/badge/2026-111827?style=flat-square) | ![cites 0](https://img.shields.io/badge/cites-0-374151?style=flat-square&labelColor=111827) |
 
 ### Distillation & Deployment Under Drift
 
@@ -64,9 +68,9 @@ A weekly-updated bibliography of research on **Tabular Foundation Models (TFMs)*
 | Paper | Authors | Focus | Links | Year | Cites |
 | :--- | :--- | :--- | :--- | :---: | :---: |
 | **Understanding the Limits of Deep Tabular Methods with Temporal Shift** (*International Conference on Machine Learning*) | Hao-Run Cai, Han-Jia Ye | Evaluates deep tabular models and TFMs under temporal shift and documents degradation relative to tree baselines. | [arXiv](https://arxiv.org/abs/2502.20260) · [PDF](https://arxiv.org/pdf/2502.20260) · [Code](https://github.com/LAMDA-Tabular/Tabular-Temporal-Shift) | ![2025](https://img.shields.io/badge/2025-111827?style=flat-square) | ![cites 18](https://img.shields.io/badge/cites-18-0F766E?style=flat-square&labelColor=111827) |
-| **CaDrift: A Time-dependent Causal Generator of Drifting Data Streams** | Eduardo Victor Lima Barboza et al. | Generates synthetic drifting data streams from time-dependent structural causal models for benchmarking. | [arXiv](https://arxiv.org/abs/2602.20329) · [PDF](https://arxiv.org/pdf/2602.20329) · [Code](https://github.com/eduardovlb/CaDrift) | ![2026](https://img.shields.io/badge/2026-111827?style=flat-square) | ![cites 1](https://img.shields.io/badge/cites-1-0F766E?style=flat-square&labelColor=111827) |
+| **CaDrift: A Time-dependent Causal Generator of Drifting Data Streams** (*Preprint*) | Eduardo Victor Lima Barboza et al. | Generates synthetic drifting data streams from time-dependent structural causal models for benchmarking. | [arXiv](https://arxiv.org/abs/2602.20329) · [PDF](https://arxiv.org/pdf/2602.20329) · [Code](https://github.com/eduardovlb/CaDrift) | ![2026](https://img.shields.io/badge/2026-111827?style=flat-square) | ![cites 1](https://img.shields.io/badge/cites-1-0F766E?style=flat-square&labelColor=111827) |
 | **Evaluating temporal robustness of tabular foundation models under real-world population drift in longitudinal health surveillance** (*Informatics in Medicine Unlocked*) | Guilherme Dal Bianco et al. | Benchmarks TabPFN, DR-TabPFN, XGBoost, and Adaptive Hoeffding Tree on 744,000 VIGITEL interviews (2006 to 2023) under population drift and feature dropout. | [DOI](https://doi.org/10.1016/j.imu.2026.101841) | ![2026](https://img.shields.io/badge/2026-111827?style=flat-square) | ![cites 0](https://img.shields.io/badge/cites-0-374151?style=flat-square&labelColor=111827) |
-| **The Anatomy and Boundary of Adaptation under Temporal Tabular Shift** | Tianyu Wang et al. | Derives identifiability and projection walls for prequential adaptation of frozen TFMs and tests proxies on eight industrial streams. | [arXiv](https://arxiv.org/abs/2609.12136) · [PDF](https://arxiv.org/pdf/2609.12136) | ![2026](https://img.shields.io/badge/2026-111827?style=flat-square) | ![cites 0](https://img.shields.io/badge/cites-0-374151?style=flat-square&labelColor=111827) |
+| **The Anatomy and Boundary of Adaptation under Temporal Tabular Shift** (*Preprint*) | Tianyu Wang et al. | Derives identifiability and projection walls for prequential adaptation of frozen TFMs and tests proxies on eight industrial streams. | [arXiv](https://arxiv.org/abs/2609.12136) · [PDF](https://arxiv.org/pdf/2609.12136) | ![2026](https://img.shields.io/badge/2026-111827?style=flat-square) | ![cites 0](https://img.shields.io/badge/cites-0-374151?style=flat-square&labelColor=111827) |
 
 ## Open-Source Repositories
 
@@ -105,6 +109,18 @@ Open-source implementations from the included papers alongside core tabular foun
 | [**selimfirat/pysad**](https://github.com/selimfirat/pysad) | Python framework for streaming anomaly detection with 50+ online univariate and multivariate detectors, drift handling, probability calibration, and prequential evaluation. | [![★ 327](https://img.shields.io/badge/%E2%98%85-327-0F766E?style=flat-square&labelColor=111827)](https://github.com/selimfirat/pysad/stargazers) |
 | [**adaptive-machine-learning/CapyMOA**](https://github.com/adaptive-machine-learning/CapyMOA) | Python streaming ML library wrapping MOA and PyTorch models for prequential evaluation, drift handling, and continual stream learning. | [![★ 154](https://img.shields.io/badge/%E2%98%85-154-0F766E?style=flat-square&labelColor=111827)](https://github.com/adaptive-machine-learning/CapyMOA/stargazers) |
 
+## Datasets & Stream Benchmarks
+
+Real-world drifting streams, temporal-split benchmarks, and synthetic generators commonly used to evaluate TFMs under nonstationary tabular data.
+
+| Benchmark | Type | Focus |
+| :--- | :--- | :--- |
+| [**USP Data Stream Repository**](https://sites.google.com/view/uspdsrepository) | Real-world streams | Collection of real-world evolving tabular streams (including NOAA Weather, Electricity, Insects, and SmartMeter) used in DualFIFO, MICE, and streaming TFM benchmarks. |
+| [**Bank Account Fraud (BAF)**](https://github.com/feedzai/bank-account-fraud) | Drifting fraud streams | Six tabular fraud-detection variants with temporal distribution shifts and severe class imbalance, used to test TFM distillation and coverage policies. |
+| [**TabReD**](https://github.com/yandex-research/tabred) | Temporal-split benchmark | Eight industry tabular datasets with chronological train/validation/test splits designed to measure model degradation under temporal shift. |
+| [**CaDrift**](https://github.com/eduardovlb/CaDrift) | Synthetic causal generator | Time-dependent structural causal model generator producing controlled abrupt, gradual, and recurring concept drift streams. |
+| [**VIGITEL Health Surveillance**](https://doi.org/10.1016/j.imu.2026.101841) | Longitudinal survey | 744,000 Brazilian public-health telephone interviews spanning 2006 to 2023, used to evaluate TabPFN and DR-TabPFN under population drift and feature dropout. |
+
 ## Scope and Inclusion Criteria
 
 Every entry directly studies TFMs or tabular in-context learning in at least one of four settings:
@@ -115,7 +131,7 @@ Every entry directly studies TFMs or tabular in-context learning in at least one
 
 Static-table TFM backbones, vision/audio/video streaming, pure LLM papers, and static domain applications are excluded from the paper tables (core TFM and streaming libraries are listed separately under Open-Source Repositories).
 
-## Data Files and Citation
+## Data Files
 
 - [`papers.json`](./papers.json): Machine-readable metadata for all papers (title, authors, year, OpenAlex citation count, venue, arXiv ID, DOI, code URL, category, and summary).
 - [`repos.json`](./repos.json): Machine-readable metadata for all open-source repositories (slug, URL, GitHub star count, category, and description).
