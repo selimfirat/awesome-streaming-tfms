@@ -5,15 +5,12 @@
 <p align="center">
   <a href="https://awesome.re"><img src="https://img.shields.io/badge/awesome-streaming%20TFMs-0F766E?style=flat-square&labelColor=111827" alt="Awesome Streaming TFMs"></a>
   <a href="#papers"><img src="https://img.shields.io/badge/papers-18-0F766E?style=flat-square&labelColor=111827" alt="Papers"></a>
-  <a href="#open-source-repositories"><img src="https://img.shields.io/badge/repos-18-0F766E?style=flat-square&labelColor=111827" alt="Open-Source Repositories"></a>
+  <a href="#open-source-repositories"><img src="https://img.shields.io/badge/repos-19-0F766E?style=flat-square&labelColor=111827" alt="Open-Source Repositories"></a>
   <a href="#weekly-updates"><img src="https://img.shields.io/badge/updated-2026--12--13-0F766E?style=flat-square&labelColor=111827" alt="Last Updated"></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-CC0--1.0-0F766E?style=flat-square&labelColor=111827" alt="License: CC0-1.0"></a>
 </p>
 
-A weekly-updated bibliography of research on **Tabular Foundation Models (TFMs)** and **tabular in-context learning** under streaming data, concept drift, temporal distribution shift, and bounded context budgets. Papers within each section are ordered by OpenAlex citation count, and open-source repositories are ordered by GitHub stars.
-
-> [!NOTE]
-> Frozen tabular foundation models adapt through in-context examples rather than gradient updates, which creates distinct failure modes on continuous streams: fixed context budgets, per-step prequential latency, and silent degradation under concept drift. Each paper row lists its venue acronym or `arXiv` status alongside OpenAlex citation counts and direct links to the paper and official code.
+Weekly-updated list of papers, benchmarks, and repositories on **Tabular Foundation Models (TFMs)** for data streams, concept drift, and temporal shift. Papers are ordered by OpenAlex citations; repositories by GitHub stars.
 
 ## Contents
 
@@ -22,7 +19,7 @@ A weekly-updated bibliography of research on **Tabular Foundation Models (TFMs)*
   - [Concept Drift, Recurring Drift & Continual Learning](#concept-drift-recurring-drift--continual-learning) (6)
   - [Distillation & Deployment Under Drift](#distillation--deployment-under-drift) (1)
   - [Benchmarks, Generators & Theory](#benchmarks-generators--theory) (4)
-- [Open-Source Repositories](#open-source-repositories) (18)
+- [Open-Source Repositories](#open-source-repositories) (19)
   - [Paper Implementations](#paper-implementations)
   - [Tabular Foundation Models & Benchmarks](#tabular-foundation-models--benchmarks)
   - [Streaming ML & Concept Drift Frameworks](#streaming-ml--concept-drift-frameworks)
@@ -94,6 +91,7 @@ Open-source implementations from the included papers alongside core tabular foun
 | [**PriorLabs/TabPFN**](https://github.com/PriorLabs/TabPFN) | Prior-data fitted network for zero-shot tabular classification and regression, used as the primary backbone across streaming TFM studies. | [![★ 8.6k](https://img.shields.io/badge/%E2%98%85-8.6k-0F766E?style=flat-square&labelColor=111827)](https://github.com/PriorLabs/TabPFN/stargazers) |
 | [**soda-inria/tabicl**](https://github.com/soda-inria/tabicl) | Open tabular foundation model (TabICL / TabICLv2) for scalable in-context learning on large tables and distilled streaming pipelines. | [![★ 1.5k](https://img.shields.io/badge/%E2%98%85-1.5k-0F766E?style=flat-square&labelColor=111827)](https://github.com/soda-inria/tabicl/stargazers) |
 | [**LAMDA-Tabular/TALENT**](https://github.com/LAMDA-Tabular/TALENT) | Tabular deep learning toolkit and benchmark covering 35+ deep models, TFMs, and temporal-shift evaluation utilities. | [![★ 873](https://img.shields.io/badge/%E2%98%85-873-0F766E?style=flat-square&labelColor=111827)](https://github.com/LAMDA-Tabular/TALENT/stargazers) |
+| [**NVIDIA/structured-data-models**](https://github.com/NVIDIA/structured-data-models) | NVIDIA's collection of foundation models and tools for structured and tabular data. | [![★ 567](https://img.shields.io/badge/%E2%98%85-567-0F766E?style=flat-square&labelColor=111827)](https://github.com/NVIDIA/structured-data-models/stargazers) |
 | [**PriorLabs/tabpfn-time-series**](https://github.com/PriorLabs/tabpfn-time-series) | Zero-shot time-series forecasting built on TabPFN via tabular feature representations. | [![★ 484](https://img.shields.io/badge/%E2%98%85-484-0F766E?style=flat-square&labelColor=111827)](https://github.com/PriorLabs/tabpfn-time-series/stargazers) |
 | [**autogluon/tabarena**](https://github.com/autogluon/tabarena) | Living benchmark for tabular machine learning comparing TFMs, gradient-boosted trees, and neural baselines. | [![★ 385](https://img.shields.io/badge/%E2%98%85-385-0F766E?style=flat-square&labelColor=111827)](https://github.com/autogluon/tabarena/stargazers) |
 | [**PriorLabs/tabpfn-extensions**](https://github.com/PriorLabs/tabpfn-extensions) | Community extensions for TabPFN including post-hoc ensembling, interpretability, and adaptation utilities. | [![★ 349](https://img.shields.io/badge/%E2%98%85-349-0F766E?style=flat-square&labelColor=111827)](https://github.com/PriorLabs/tabpfn-extensions/stargazers) |

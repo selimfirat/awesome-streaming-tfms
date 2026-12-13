@@ -99,6 +99,17 @@
     "description": "Tabular deep learning toolkit and benchmark covering 35+ deep models, TFMs, and temporal-shift evaluation utilities."
   },
   {
+    "slug": "NVIDIA/structured-data-models",
+    "url": "https://github.com/NVIDIA/structured-data-models",
+    "stars": 567,
+    "stars_human": "567",
+    "category": "Tabular Foundation Models & Benchmarks",
+    "paper_key": null,
+    "paper_name": "",
+    "paper_url": "",
+    "description": "NVIDIA's collection of foundation models and tools for structured and tabular data."
+  },
+  {
     "slug": "PriorLabs/tabpfn-time-series",
     "url": "https://github.com/PriorLabs/tabpfn-time-series",
     "stars": 484,
