@@ -15,7 +15,7 @@
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-CC0--1.0-0F766E?style=flat-square&labelColor=111827" alt="License: CC0-1.0"></a>
 </p>
 
-Weekly-updated list of papers, benchmarks, and repositories on **Tabular Foundation Models (TFMs)** for data streams, concept drift, and temporal shift. Papers are ordered by OpenAlex citations; repositories by GitHub stars.
+Weekly-updated list of papers, benchmarks, and repositories on **Tabular Foundation Models (TFMs)** for data streams, concept drift, and temporal shift.
 
 ## Contents
 
