@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Awesome Streaming TFMs">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="60%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0F2A2E"/>
+    </linearGradient>
+    <linearGradient id="streamWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F766E" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#14B8A6" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0.95"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="260" rx="14" fill="url(#bg)"/>
+
+  <!-- Subtle tabular grid motif on the right -->
+  <g stroke="#1F2937" stroke-width="1" opacity="0.85">
+    <line x1="760" y1="36" x2="1150" y2="36"/>
+    <line x1="760" y1="76" x2="1150" y2="76"/>
+    <line x1="760" y1="116" x2="1150" y2="116"/>
+    <line x1="760" y1="156" x2="1150" y2="156"/>
+    <line x1="760" y1="196" x2="1150" y2="196"/>
+    <line x1="760" y1="224" x2="1150" y2="224"/>
+    <line x1="760" y1="36" x2="760" y2="224"/>
+    <line x1="838" y1="36" x2="838" y2="224"/>
+    <line x1="916" y1="36" x2="916" y2="224"/>
+    <line x1="994" y1="36" x2="994" y2="224"/>
+    <line x1="1072" y1="36" x2="1072" y2="224"/>
+    <line x1="1150" y1="36" x2="1150" y2="224"/>
+  </g>
+
+  <!-- Highlighted table cells (bounded context window) -->
+  <rect x="839" y="77" width="76" height="38" fill="#0F766E" opacity="0.32"/>
+  <rect x="917" y="117" width="76" height="38" fill="#0F766E" opacity="0.45"/>
+  <rect x="995" y="77" width="76" height="38" fill="#14B8A6" opacity="0.28"/>
+  <rect x="1073" y="157" width="76" height="38" fill="#D97706" opacity="0.32"/>
+
+  <!-- Streaming concept-drift curve -->
+  <path d="M 760 170 C 820 165, 860 112, 916 118 C 968 124, 1005 72, 1058 84 C 1098 93, 1118 158, 1150 142"
+        fill="none" stroke="url(#streamWave)" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="916" cy="118" r="5" fill="#14B8A6"/>
+  <circle cx="1058" cy="84" r="5" fill="#D97706"/>
+  <circle cx="1150" cy="142" r="4.5" fill="#F59E0B"/>
+
+  <!-- Left brand accent bar -->
+  <rect x="52" y="54" width="6" height="152" rx="3" fill="#0F766E"/>
+
+  <!-- Typography -->
+  <text x="80" y="92" fill="#14B8A6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="600" letter-spacing="2.2">LITERATURE TRACKER · TABULAR IN-CONTEXT LEARNING</text>
+  <text x="80" y="144" fill="#F9FAFB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-0.5">Awesome Streaming TFMs</text>
+  <text x="80" y="182" fill="#9CA3AF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18">Tabular foundation models under data streams, concept drift, and temporal shift.</text>
+  <text x="80" y="212" fill="#6B7280" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">Deep Stream Teal #0F766E  ·  Slate #111827  ·  Drift Amber #D97706</text>
+</svg>

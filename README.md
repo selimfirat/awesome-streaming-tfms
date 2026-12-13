@@ -1,83 +1,90 @@
-# Awesome Streaming TFMs
+<p align="center">
+  <img src="./assets/banner.svg" alt="Awesome Streaming TFMs" width="100%">
+</p>
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Papers](https://img.shields.io/badge/papers-18-blue.svg)](#papers) [![Last Updated](https://img.shields.io/badge/updated-2026-12-13-brightgreen.svg)](#)
+<p align="center">
+  <a href="https://awesome.re"><img src="https://img.shields.io/badge/awesome-streaming%20TFMs-0F766E?style=flat-square&labelColor=111827" alt="Awesome Streaming TFMs"></a>
+  <a href="#papers"><img src="https://img.shields.io/badge/papers-18-0F766E?style=flat-square&labelColor=111827" alt="Papers"></a>
+  <a href="#weekly-updates"><img src="https://img.shields.io/badge/updated-2026--12--13-0F766E?style=flat-square&labelColor=111827" alt="Last Updated"></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-CC0--1.0-0F766E?style=flat-square&labelColor=111827" alt="License: CC0-1.0"></a>
+</p>
 
-A curated, weekly-updated collection of research papers on **Tabular Foundation Models (TFMs)** and **tabular in-context learning** for **streaming data, concept drift, recurring drift, temporal distribution shift, and bounded context management**.
+A weekly-updated bibliography of research on **Tabular Foundation Models (TFMs)** and **tabular in-context learning** under streaming data, concept drift, temporal distribution shift, and bounded context budgets.
 
-## Scope & Inclusion Criteria
+## Contents
 
-This list is intentionally strict. Every paper included directly targets TFMs or tabular in-context learning under at least one of:
-- Streaming / prequential learning and bounded context management
-- Concept drift, recurring drift, or temporal distribution shift
-- Distillation or low-latency deployment of TFMs on drifting streams
-- Drifting stream generators, longitudinal benchmarks, or theoretical adaptation limits for TFMs
-
-Generic static-table TFM backbones, vision/audio/video streaming, pure LLM papers, and static domain applications are excluded.
-
-## Quick Use
-
-- Browse papers by theme below.
-- Use [`papers.json`](./papers.json) for machine-readable metadata (titles, authors, DOIs, arXiv IDs, categories, summaries).
-- Import [`papers.bib`](./papers.bib) directly into LaTeX, Zotero, or JabRef.
+- [Streaming Adaptation & Bounded Context](#streaming-adaptation--bounded-context) (7)
+- [Concept Drift, Recurring Drift & Continual Learning](#concept-drift-recurring-drift--continual-learning) (6)
+- [Distillation & Deployment Under Drift](#distillation--deployment-under-drift) (1)
+- [Benchmarks, Generators & Theory](#benchmarks-generators--theory) (4)
+- [Scope and Inclusion Criteria](#scope-and-inclusion-criteria)
+- [Data Files and Citation](#data-files-and-citation)
+- [Weekly Updates](#weekly-updates)
+- [Contributing](#contributing)
 
 ## Papers
 
 ### Streaming Adaptation & Bounded Context
 
-- **Bounded Context Management for Tabular Foundation Models on Stream Learning** — Lee, Jinmo et al. (2026) — [arXiv:2606.18677](https://arxiv.org/abs/2606.18677) | [PDF](https://arxiv.org/pdf/2606.18677)
-  - Bounded context management for tabular foundation models on evolving data streams.
-- **CRUMB: Efficient Prior Fitted Network Inference via Distributionally Matched Context Batching** — Jamie Heredge et al. (2026) — [arXiv:2606.11473](https://arxiv.org/abs/2606.11473) | [PDF](https://arxiv.org/pdf/2606.11473)
-  - Distributionally matched context batching to maintain representative in-context sets under streaming shifts.
-- **In-context Learning of Evolving Data Streams with Tabular Foundational Models** — Afonso Lourenço et al. (2026) · *ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)* — [arXiv:2502.16840](https://arxiv.org/abs/2502.16840) | [PDF](https://arxiv.org/pdf/2502.16840)
-  - Dual-buffer FIFO context management enabling in-context learning of evolving data streams with tabular foundation models.
-- **Manifold-Aligned In-Context Learning: Hybrid Retrieval-Augmented Tabular Foundation Models for Ambient Intelligence** — Baobing Zhang et al. (2026) · *IEEE Internet of Things Journal* — [DOI:10.1109/jiot.2026.3720795](https://doi.org/10.1109/jiot.2026.3720795) | [PDF](https://patrick.holthaus.info/publications/Zhang2026b.pdf)
-  - Hybrid temporal-anchor and NCA manifold-retrieval TFM inference under fixed context budgets for nonstationary ambient-sensor streams.
-- **Rethinking Tabular Foundation Models On Data Streams** — Nilesh Verma et al. (2026) — [arXiv:2610.05352](https://arxiv.org/abs/2610.05352) | [PDF](https://arxiv.org/pdf/2610.05352)
-  - Critically evaluates tabular foundation models in prequential streaming settings and examines practical bottlenecks for online deployment.
-- **Sparse Adaptation for In-Context Learning on Data Streams** — J. Neves et al. (2026) — [arXiv:2611.33325](https://arxiv.org/abs/2611.33325) | [PDF](https://arxiv.org/pdf/2611.33325)
-  - Sparse TFM adaptation reusing KV-caches between drift events, guided by prequential error monitoring and online class-specific micro-clustering.
-- **Streaming Hierarchical Inference with Tabular Foundation Models** — Vítor Crista et al. (2026) — [arXiv:2609.07956](https://arxiv.org/abs/2609.07956) | [PDF](https://arxiv.org/pdf/2609.07956)
-  - Streaming hierarchical inference architecture for scaling tabular foundation models on continuous streams.
+| Year | Paper | Authors | Links | Focus |
+| :---: | :--- | :--- | :--- | :--- |
+| 2026 | **Bounded Context Management for Tabular Foundation Models on Stream Learning** | Lee, Jinmo et al. | [arXiv](https://arxiv.org/abs/2606.18677) · [PDF](https://arxiv.org/pdf/2606.18677) | Manages fixed-size context windows for TFMs operating on nonstationary data streams. |
+| 2026 | **CRUMB: Efficient Prior Fitted Network Inference via Distributionally Matched Context Batching** | Jamie Heredge et al. | [arXiv](https://arxiv.org/abs/2606.11473) · [PDF](https://arxiv.org/pdf/2606.11473) | Selects distributionally matched context batches to align support sets with shifting streams. |
+| 2026 | **In-context Learning of Evolving Data Streams with Tabular Foundational Models**(*ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)*) | Afonso Lourenço et al. | [arXiv](https://arxiv.org/abs/2502.16840) · [PDF](https://arxiv.org/pdf/2502.16840) | Uses a dual-buffer FIFO context policy for in-context learning on evolving data streams. |
+| 2026 | **Manifold-Aligned In-Context Learning: Hybrid Retrieval-Augmented Tabular Foundation Models for Ambient Intelligence**(*IEEE Internet of Things Journal*) | Baobing Zhang et al. | [DOI](https://doi.org/10.1109/jiot.2026.3720795) · [PDF](https://patrick.holthaus.info/publications/Zhang2026b.pdf) | Combines a recent temporal anchor with NCA manifold retrieval under a fixed context budget on ambient-sensor streams. |
+| 2026 | **Rethinking Tabular Foundation Models On Data Streams** | Nilesh Verma et al. | [arXiv](https://arxiv.org/abs/2610.05352) · [PDF](https://arxiv.org/pdf/2610.05352) | Evaluates TFMs under prequential streaming protocols and identifies latency and adaptation bottlenecks. |
+| 2026 | **Sparse Adaptation for In-Context Learning on Data Streams** | J. Neves et al. | [arXiv](https://arxiv.org/abs/2611.33325) · [PDF](https://arxiv.org/pdf/2611.33325) | Reuses KV-caches between drift events and triggers class-proportional refits via prequential error and online micro-clustering. |
+| 2026 | **Streaming Hierarchical Inference with Tabular Foundation Models** | Vítor Crista et al. | [arXiv](https://arxiv.org/abs/2609.07956) · [PDF](https://arxiv.org/pdf/2609.07956) | Introduces hierarchical streaming inference to scale TFMs across continuous streams. |
 
 ### Concept Drift, Recurring Drift & Continual Learning
 
-- **Bridging Streaming Continual Learning via In-Context Large Tabular Models** — Afonso Lourenço et al. (2026) · *CEUR Workshop Proceedings* — [arXiv:2512.11668](https://arxiv.org/abs/2512.11668) | [PDF](https://arxiv.org/pdf/2512.11668)
-  - Bridges streaming continual learning via in-context learning with large tabular models without gradient-based parameter updates.
-- **NOMADD: Numerical Optimization of Models Adapting to Data Drift** — Swapn Shah, Keith Burghardt (2026) — [arXiv:2608.02845](https://arxiv.org/abs/2608.02845) | [PDF](https://arxiv.org/pdf/2608.02845)
-  - Numerical optimization framework for adapting tabular models to evolving data drift.
-- **Recall or Relearn? A Mixture of In-Context Experts for Recurring Concept Drift** — Zhangkai Wu et al. (2026) — [arXiv:2610.36585](https://arxiv.org/abs/2610.36585) | [PDF](https://arxiv.org/pdf/2610.36585)
-  - Mixture of in-context experts designed specifically to detect and reuse contexts across recurring concept drift.
-- **Feature-aware Modulation for Learning from Temporal Tabular Data** — Hao-Run Cai, Han-Jia Ye (2025) · *neural information processing systems* — [arXiv:2512.03678](https://arxiv.org/abs/2512.03678) | [PDF](https://arxiv.org/pdf/2512.03678)
-  - Feature-aware modulation mechanisms for adapting tabular models to temporal tabular data.
-- **In-Context Adaptation to Concept Drift for Learned Database Operations** — Jiaqi Zhu et al. (2025) · *International Conference on Machine Learning* — [arXiv:2505.04404](https://arxiv.org/abs/2505.04404) | [PDF](https://arxiv.org/pdf/2505.04404)
-  - In-context adaptation to concept drift for learned database workloads and dynamic tabular systems.
-- **Drift-Resilient TabPFN: In-Context Learning Temporal Distribution Shifts on Tabular Data** — Kai Helli et al. (2024) · *neural information processing systems* — [arXiv:2411.10634](https://arxiv.org/abs/2411.10634) | [PDF](https://arxiv.org/pdf/2411.10634)
-  - Pretrains TabPFN on synthetic temporal distribution shifts to enable zero-shot in-context adaptation to drifting tabular data.
+| Year | Paper | Authors | Links | Focus |
+| :---: | :--- | :--- | :--- | :--- |
+| 2026 | **Bridging Streaming Continual Learning via In-Context Large Tabular Models**(*CEUR Workshop Proceedings*) | Afonso Lourenço et al. | [arXiv](https://arxiv.org/abs/2512.11668) · [PDF](https://arxiv.org/pdf/2512.11668) | Applies in-context learning with large tabular models to streaming continual learning without gradient updates. |
+| 2026 | **NOMADD: Numerical Optimization of Models Adapting to Data Drift** | Swapn Shah, Keith Burghardt | [arXiv](https://arxiv.org/abs/2608.02845) · [PDF](https://arxiv.org/pdf/2608.02845) | Formulates numerical optimization procedures for adapting tabular models under data drift. |
+| 2026 | **Recall or Relearn? A Mixture of In-Context Experts for Recurring Concept Drift** | Zhangkai Wu et al. | [arXiv](https://arxiv.org/abs/2610.36585) · [PDF](https://arxiv.org/pdf/2610.36585) | Uses a mixture of in-context experts to detect recurring concept drift and reuse prior context memories. |
+| 2025 | **Feature-aware Modulation for Learning from Temporal Tabular Data**(*neural information processing systems*) | Hao-Run Cai, Han-Jia Ye | [arXiv](https://arxiv.org/abs/2512.03678) · [PDF](https://arxiv.org/pdf/2512.03678) | Modulates tabular representations at the feature level to track temporal shifts across sequential tables. |
+| 2025 | **In-Context Adaptation to Concept Drift for Learned Database Operations**(*International Conference on Machine Learning*) | Jiaqi Zhu et al. | [arXiv](https://arxiv.org/abs/2505.04404) · [PDF](https://arxiv.org/pdf/2505.04404) | Applies in-context adaptation to handle concept drift in learned database components over changing workloads. |
+| 2024 | **Drift-Resilient TabPFN: In-Context Learning Temporal Distribution Shifts on Tabular Data**(*neural information processing systems*) | Kai Helli et al. | [arXiv](https://arxiv.org/abs/2411.10634) · [PDF](https://arxiv.org/pdf/2411.10634) | Pretrains TabPFN on synthetic temporal shifts for zero-shot in-context adaptation without parameter updates. |
 
 ### Distillation & Deployment Under Drift
 
-- **Coverage Beats Chronology: Distilling Tabular Foundation Models for Drifting, Rare-Event Financial Risk** — Tian Qin (2026) · *ACM International Conference on AI in Finance (ICAIF)* — [DOI:10.1145/3858063.3858811](https://doi.org/10.1145/3858063.3858811)
-  - Distills TabICLv2 into CPU-ready trees across five drifting fraud streams (retaining 96% incremental gain at 107x speedup) and shows target coverage beats forward-chained chronology 6:1.
+| Year | Paper | Authors | Links | Focus |
+| :---: | :--- | :--- | :--- | :--- |
+| 2026 | **Coverage Beats Chronology: Distilling Tabular Foundation Models for Drifting, Rare-Event Financial Risk**(*ACM International Conference on AI in Finance (ICAIF)*) | Tian Qin | [DOI](https://doi.org/10.1145/3858063.3858811) | Distills TabICLv2 into CPU trees on five drifting fraud streams (96% gain retention, 107x batched speedup); target coverage beats forward-chained chronology 6:1 on BAF. |
 
 ### Benchmarks, Generators & Theory
 
-- **CaDrift: A Time-dependent Causal Generator of Drifting Data Streams** — Eduardo Victor Lima Barboza et al. (2026) — [arXiv:2602.20329](https://arxiv.org/abs/2602.20329) | [PDF](https://arxiv.org/pdf/2602.20329)
-  - Time-dependent causal generator for synthesizing realistic drifting data streams to benchmark streaming tabular models.
-- **Evaluating temporal robustness of tabular foundation models under real-world population drift in longitudinal health surveillance** — Guilherme Dal Bianco et al. (2026) · *Informatics in Medicine Unlocked* — [DOI:10.1016/j.imu.2026.101841](https://doi.org/10.1016/j.imu.2026.101841)
-  - 18-year longitudinal benchmark (744K VIGITEL interviews) comparing TabPFN, DR-TabPFN, XGBoost, and Adaptive Hoeffding Tree under real-world population drift.
-- **The Anatomy and Boundary of Adaptation under Temporal Tabular Shift** — Tianyu Wang et al. (2026) — [arXiv:2609.12136](https://arxiv.org/abs/2609.12136) | [PDF](https://arxiv.org/pdf/2609.12136)
-  - Diagnostic anatomy and theoretical identifiability/projection walls for prequential adaptation of frozen TFMs under temporal tabular shift.
-- **Understanding the Limits of Deep Tabular Methods with Temporal Shift** — Hao-Run Cai, Han-Jia Ye (2025) · *International Conference on Machine Learning* — [arXiv:2502.20260](https://arxiv.org/abs/2502.20260) | [PDF](https://arxiv.org/pdf/2502.20260)
-  - Systematic evaluation exposing the limitations of deep tabular models and TFMs under real-world temporal distribution shift.
+| Year | Paper | Authors | Links | Focus |
+| :---: | :--- | :--- | :--- | :--- |
+| 2026 | **CaDrift: A Time-dependent Causal Generator of Drifting Data Streams** | Eduardo Victor Lima Barboza et al. | [arXiv](https://arxiv.org/abs/2602.20329) · [PDF](https://arxiv.org/pdf/2602.20329) | Generates synthetic drifting data streams from time-dependent structural causal models for benchmarking. |
+| 2026 | **Evaluating temporal robustness of tabular foundation models under real-world population drift in longitudinal health surveillance**(*Informatics in Medicine Unlocked*) | Guilherme Dal Bianco et al. | [DOI](https://doi.org/10.1016/j.imu.2026.101841) | Benchmarks TabPFN, DR-TabPFN, XGBoost, and Adaptive Hoeffding Tree on 744,000 VIGITEL interviews (2006 to 2023) under population drift and feature dropout. |
+| 2026 | **The Anatomy and Boundary of Adaptation under Temporal Tabular Shift** | Tianyu Wang et al. | [arXiv](https://arxiv.org/abs/2609.12136) · [PDF](https://arxiv.org/pdf/2609.12136) | Derives identifiability and projection walls for prequential adaptation of frozen TFMs and tests proxies on eight industrial streams. |
+| 2025 | **Understanding the Limits of Deep Tabular Methods with Temporal Shift**(*International Conference on Machine Learning*) | Hao-Run Cai, Han-Jia Ye | [arXiv](https://arxiv.org/abs/2502.20260) · [PDF](https://arxiv.org/pdf/2502.20260) | Evaluates deep tabular models and TFMs under temporal shift and documents degradation relative to tree baselines. |
 
-## Weekly Automated Updates
+## Scope and Inclusion Criteria
 
-This repository is updated weekly via a forward-citation snowballing pipeline querying OpenAlex and the Semantic Scholar Graph API from core streaming-TFM seeds, followed by dual-axis filtering and a strict research gate.
+Every entry directly studies TFMs or tabular in-context learning in at least one of four settings:
+- Streaming or prequential learning with bounded context management
+- Concept drift, recurring drift, or temporal distribution shift
+- Distillation and low-latency deployment of TFMs on drifting streams
+- Drifting stream generators, longitudinal benchmarks, or theoretical limits of TFM adaptation
+
+Static-table TFM backbones, vision/audio/video streaming, pure LLM papers, and static domain applications are excluded.
+
+## Data Files and Citation
+
+- [`papers.json`](./papers.json): Machine-readable metadata for all entries (title, authors, year, venue, arXiv ID, DOI, category, and summary).
+- [`papers.bib`](./papers.bib): BibTeX entries ready for LaTeX, Zotero, or JabRef.
+
+## Weekly Updates
+
+New entries are discovered each Monday through forward-citation tracking on OpenAlex and the Semantic Scholar Graph API from 13 core seeds plus promoted papers (up to snowball depth 3). Candidates pass dual-axis keyword filtering and a manual scope check before entering the tables.
 
 ## Contributing
 
-Missing a relevant paper? Open an issue or pull request following [`CONTRIBUTING.md`](./CONTRIBUTING.md).
+To suggest a missing paper or correction, open an issue or pull request following [`CONTRIBUTING.md`](./CONTRIBUTING.md).
 
 ## License
 
-To the extent possible under law, this repository is dedicated to the public domain under [CC0 1.0 Universal](./LICENSE).
+This repository is dedicated to the public domain under [CC0 1.0 Universal](./LICENSE).
