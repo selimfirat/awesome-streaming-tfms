@@ -30,7 +30,8 @@ Weekly-updated list of papers, benchmarks, and repositories on **Tabular Foundat
   - [Streaming ML & Concept Drift Frameworks](#streaming-ml--concept-drift-frameworks)
 - [Datasets & Stream Benchmarks](#datasets--stream-benchmarks) (5)
 - [Scope and Inclusion Criteria](#scope-and-inclusion-criteria)
-- [Data Files](#data-files)
+- [FAQ](#faq)
+- [Data Files & AI Agents](#data-files--ai-agents)
 - [Weekly Updates](#weekly-updates)
 - [Contributing](#contributing)
 
@@ -134,8 +135,22 @@ Every entry directly studies TFMs or tabular in-context learning in at least one
 
 Static-table TFM backbones, vision/audio/video streaming, pure LLM papers, and static domain applications are excluded from the paper tables (core TFM and streaming libraries are listed separately under Open-Source Repositories).
 
-## Data Files
+## FAQ
 
+**What is a streaming tabular foundation model (streaming TFM)?**  
+A streaming TFM applies in-context tabular foundation models such as TabPFN, TabICL, or TabDPT to sequential data streams under bounded context windows, label delay, and concept drift.
+
+**How do streaming TFMs adapt to concept drift without full retraining?**  
+Current methods update the in-context support set via sliding or drift-triggered windows, modulate temporal embeddings, use causal or synthetic drift priors, or distill TFM predictions into fast online learners.
+
+**Where can scripts and AI agents read the structured catalog?**  
+Use llms.txt for an agent index, llms-full.txt for a single-file badge-free Markdown digest, catalog.jsonld for Schema.org linked data, papers.json and repos.json for JSON arrays, or papers.bib for BibTeX.
+
+## Data Files & AI Agents
+
+- [`llms.txt`](./llms.txt): Concise index following the `llmstxt.org` specification for AI agents and RAG pipelines.
+- [`llms-full.txt`](./llms-full.txt): Complete, badge-free single-file Markdown digest of every paper, repository, benchmark, and FAQ.
+- [`catalog.jsonld`](./catalog.jsonld): Schema.org JSON-LD graph (`Dataset`, `ScholarlyArticle`, `SoftwareSourceCode`, `FAQPage`).
 - [`papers.json`](./papers.json): Machine-readable metadata for all papers (title, authors, year, OpenAlex citation count, venue, arXiv ID, DOI, code URL, category, and summary).
 - [`repos.json`](./repos.json): Machine-readable metadata for all open-source repositories (slug, URL, GitHub star count, category, and description).
 - [`papers.bib`](./papers.bib): BibTeX entries ready for LaTeX, Zotero, or JabRef.

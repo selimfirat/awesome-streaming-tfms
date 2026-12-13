@@ -1,0 +1,57 @@
+# Awesome Streaming TFMs
+
+> Curated research papers, benchmarks, and open-source repositories on Tabular Foundation Models for streaming data, concept drift, and temporal shift. Maintained at https://github.com/selimfirat/awesome-streaming-tfms (18 papers, 19 open-source repositories; updated 2026-12-13).
+
+## Machine-Readable Endpoints
+
+- [Full Plain-Text Digest (llms-full.txt)](https://raw.githubusercontent.com/selimfirat/awesome-streaming-tfms/main/llms-full.txt): Complete badge-free Markdown catalog of every paper, repository, benchmark, and FAQ.
+- [Papers JSON (papers.json)](https://raw.githubusercontent.com/selimfirat/awesome-streaming-tfms/main/papers.json): Structured JSON array of all curated papers with titles, venues, years, citation counts, URLs, and summaries.
+- [Repositories JSON (repos.json)](https://raw.githubusercontent.com/selimfirat/awesome-streaming-tfms/main/repos.json): Structured JSON array of official implementations and ecosystem frameworks with GitHub star counts.
+- [Schema.org Linked Data (catalog.jsonld)](https://raw.githubusercontent.com/selimfirat/awesome-streaming-tfms/main/catalog.jsonld): JSON-LD graph with Dataset, ScholarlyArticle, SoftwareSourceCode, and FAQPage entities.
+- [BibTeX Bibliography (papers.bib)](https://raw.githubusercontent.com/selimfirat/awesome-streaming-tfms/main/papers.bib): Ready-to-cite BibTeX entries for all curated papers.
+- [Human-Readable Catalog (README.md)](https://github.com/selimfirat/awesome-streaming-tfms): Categorized tables with badges and navigation.
+
+## Taxonomy & Scope
+
+- **Streaming Adaptation & Bounded Context**: 7 papers
+- **Concept Drift, Recurring Drift & Continual Learning**: 6 papers
+- **Distillation & Deployment Under Drift**: 1 papers
+- **Benchmarks, Generators & Theory**: 4 papers
+
+Inclusion criteria:
+- Streaming or prequential learning with bounded context management
+- Concept drift, recurring drift, or temporal distribution shift
+- Distillation and low-latency deployment of TFMs on drifting streams
+- Drifting stream generators, longitudinal benchmarks, or theoretical limits of TFM adaptation
+
+## Highest-Cited Papers
+
+- [Drift-Resilient TabPFN: In-Context Learning Temporal Distribution Shifts on Tabular Data](https://arxiv.org/abs/2411.10634) (2024, neural information processing systems, 77 citations): Pretrains TabPFN on synthetic temporal shifts for zero-shot in-context adaptation without parameter updates.
+- [In-context Learning of Evolving Data Streams with Tabular Foundational Models](https://arxiv.org/abs/2502.16840) (2026, ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), 19 citations): Uses a dual-buffer FIFO context policy for in-context learning on evolving data streams.
+- [Understanding the Limits of Deep Tabular Methods with Temporal Shift](https://arxiv.org/abs/2502.20260) (2025, International Conference on Machine Learning, 18 citations): Evaluates deep tabular models and TFMs under temporal shift and documents degradation relative to tree baselines.
+- [Bridging Streaming Continual Learning via In-Context Large Tabular Models](https://arxiv.org/abs/2512.11668) (2026, CEUR Workshop Proceedings, 9 citations): Applies in-context learning with large tabular models to streaming continual learning without gradient updates.
+- [In-Context Adaptation to Concept Drift for Learned Database Operations](https://arxiv.org/abs/2505.04404) (2025, International Conference on Machine Learning, 8 citations): Applies in-context adaptation to handle concept drift in learned database components over changing workloads.
+- [Feature-aware Modulation for Learning from Temporal Tabular Data](https://arxiv.org/abs/2512.03678) (2025, neural information processing systems, 7 citations): Modulates tabular representations at the feature level to track temporal shifts across sequential tables.
+- [Bounded Context Management for Tabular Foundation Models on Stream Learning](https://arxiv.org/abs/2606.18677) (2026, arXiv, 3 citations): Manages fixed-size context windows for TFMs operating on nonstationary data streams.
+- [CRUMB: Efficient Prior Fitted Network Inference via Distributionally Matched Context Batching](https://arxiv.org/abs/2606.11473) (2026, arXiv, 3 citations): Selects distributionally matched context batches to align support sets with shifting streams.
+- [Streaming Hierarchical Inference with Tabular Foundation Models](https://arxiv.org/abs/2609.07956) (2026, arXiv, 1 citations): Introduces hierarchical streaming inference to scale TFMs across continuous streams.
+- [Recall or Relearn? A Mixture of In-Context Experts for Recurring Concept Drift](https://arxiv.org/abs/2610.36585) (2026, arXiv, 1 citations): Uses a mixture of in-context experts to detect recurring concept drift and reuse prior context memories.
+
+## Top Open-Source Repositories
+
+- [PriorLabs/TabPFN](https://github.com/PriorLabs/TabPFN) (8628 stars, Tabular Foundation Models & Benchmarks): Prior-data fitted network for zero-shot tabular classification and regression, used as the primary backbone across streaming TFM studies.
+- [online-ml/river](https://github.com/online-ml/river) (6149 stars, Streaming ML & Concept Drift Frameworks): Python library for online machine learning, concept drift detectors (ADWIN, KSWIN, Page-Hinkley), and prequential evaluation.
+- [soda-inria/tabicl](https://github.com/soda-inria/tabicl) (1548 stars, Tabular Foundation Models & Benchmarks): Open tabular foundation model (TabICL / TabICLv2) for scalable in-context learning on large tables and distilled streaming pipelines.
+- [LAMDA-Tabular/TALENT](https://github.com/LAMDA-Tabular/TALENT) (873 stars, Tabular Foundation Models & Benchmarks): Tabular deep learning toolkit and benchmark covering 35+ deep models, TFMs, and temporal-shift evaluation utilities.
+- [Waikato/moa](https://github.com/Waikato/moa) (671 stars, Streaming ML & Concept Drift Frameworks): Massive Online Analysis framework in Java for evolving data stream mining, drift generators, and prequential benchmarks.
+- [NVIDIA/structured-data-models](https://github.com/NVIDIA/structured-data-models) (567 stars, Tabular Foundation Models & Benchmarks): NVIDIA's collection of foundation models and tools for structured and tabular data.
+- [PriorLabs/tabpfn-time-series](https://github.com/PriorLabs/tabpfn-time-series) (484 stars, Tabular Foundation Models & Benchmarks): Zero-shot time-series forecasting built on TabPFN via tabular feature representations.
+- [autogluon/tabarena](https://github.com/autogluon/tabarena) (385 stars, Tabular Foundation Models & Benchmarks): Living benchmark for tabular machine learning comparing TFMs, gradient-boosted trees, and neural baselines.
+- [PriorLabs/tabpfn-extensions](https://github.com/PriorLabs/tabpfn-extensions) (349 stars, Tabular Foundation Models & Benchmarks): Community extensions for TabPFN including post-hoc ensembling, interpretability, and adaptation utilities.
+- [selimfirat/pysad](https://github.com/selimfirat/pysad) (327 stars, Streaming ML & Concept Drift Frameworks): Python framework for streaming anomaly detection with 50+ online univariate and multivariate detectors, drift handling, probability calibration, and prequential evaluation.
+
+## Key Questions
+
+- **What is a streaming tabular foundation model (streaming TFM)?** A streaming TFM applies in-context tabular foundation models such as TabPFN, TabICL, or TabDPT to sequential data streams under bounded context windows, label delay, and concept drift.
+- **How do streaming TFMs adapt to concept drift without full retraining?** Current methods update the in-context support set via sliding or drift-triggered windows, modulate temporal embeddings, use causal or synthetic drift priors, or distill TFM predictions into fast online learners.
+- **Where can scripts and AI agents read the structured catalog?** Use llms.txt for an agent index, llms-full.txt for a single-file badge-free Markdown digest, catalog.jsonld for Schema.org linked data, papers.json and repos.json for JSON arrays, or papers.bib for BibTeX.

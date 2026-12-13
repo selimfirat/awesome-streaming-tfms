@@ -1,0 +1,749 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Dataset",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#dataset",
+      "name": "Awesome Streaming TFMs",
+      "description": "Curated, weekly-updated list of papers, benchmarks, and open-source repos on Streaming Tabular Foundation Models (TabPFN, TabICL, concept drift, temporal shift).",
+      "url": "https://github.com/selimfirat/awesome-streaming-tfms",
+      "dateModified": "2026-12-13",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "keywords": [
+        "tabular-foundation-models",
+        "tabpfn",
+        "streaming-machine-learning",
+        "concept-drift",
+        "online-learning",
+        "in-context-learning",
+        "tabular-data",
+        "temporal-shift",
+        "continual-learning",
+        "data-streams",
+        "awesome-list",
+        "machine-learning",
+        "research-papers",
+        "llms-txt",
+        "benchmarks"
+      ],
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "name": "llms.txt",
+          "encodingFormat": "text/markdown",
+          "contentUrl": "https://raw.githubusercontent.com/selimfirat/awesome-streaming-tfms/main/llms.txt"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "llms-full.txt",
+          "encodingFormat": "text/markdown",
+          "contentUrl": "https://raw.githubusercontent.com/selimfirat/awesome-streaming-tfms/main/llms-full.txt"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "papers.json",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://raw.githubusercontent.com/selimfirat/awesome-streaming-tfms/main/papers.json"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "repos.json",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://raw.githubusercontent.com/selimfirat/awesome-streaming-tfms/main/repos.json"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "papers.bib",
+          "encodingFormat": "application/x-bibtex",
+          "contentUrl": "https://raw.githubusercontent.com/selimfirat/awesome-streaming-tfms/main/papers.bib"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "catalog.jsonld",
+          "encodingFormat": "application/ld+json",
+          "contentUrl": "https://raw.githubusercontent.com/selimfirat/awesome-streaming-tfms/main/catalog.jsonld"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a streaming tabular foundation model (streaming TFM)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A streaming TFM applies in-context tabular foundation models such as TabPFN, TabICL, or TabDPT to sequential data streams under bounded context windows, label delay, and concept drift."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do streaming TFMs adapt to concept drift without full retraining?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Current methods update the in-context support set via sliding or drift-triggered windows, modulate temporal embeddings, use causal or synthetic drift priors, or distill TFM predictions into fast online learners."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can scripts and AI agents read the structured catalog?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use llms.txt for an agent index, llms-full.txt for a single-file badge-free Markdown digest, catalog.jsonld for Schema.org linked data, papers.json and repos.json for JSON arrays, or papers.bib for BibTeX."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#paper-1",
+      "name": "In-context Learning of Evolving Data Streams with Tabular Foundational Models",
+      "headline": "In-context Learning of Evolving Data Streams with Tabular Foundational Models",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-streaming-tfms#dataset"
+      },
+      "about": "Streaming Adaptation & Bounded Context",
+      "description": "Uses a dual-buffer FIFO context policy for in-context learning on evolving data streams.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 19
+      },
+      "url": "https://arxiv.org/abs/2502.16840",
+      "sameAs": "https://arxiv.org/abs/2502.16840",
+      "identifier": "https://doi.org/10.1145/3770854.3780305",
+      "publication": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#paper-2",
+      "name": "Bounded Context Management for Tabular Foundation Models on Stream Learning",
+      "headline": "Bounded Context Management for Tabular Foundation Models on Stream Learning",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-streaming-tfms#dataset"
+      },
+      "about": "Streaming Adaptation & Bounded Context",
+      "description": "Manages fixed-size context windows for TFMs operating on nonstationary data streams.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 3
+      },
+      "url": "https://arxiv.org/abs/2606.18677",
+      "sameAs": "https://arxiv.org/abs/2606.18677",
+      "identifier": "https://doi.org/10.48550/arxiv.2606.18677",
+      "publication": "arXiv",
+      "codeRepository": "https://github.com/morcellinus/CURE-ICML-FMSD"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#paper-3",
+      "name": "CRUMB: Efficient Prior Fitted Network Inference via Distributionally Matched Context Batching",
+      "headline": "CRUMB: Efficient Prior Fitted Network Inference via Distributionally Matched Context Batching",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-streaming-tfms#dataset"
+      },
+      "about": "Streaming Adaptation & Bounded Context",
+      "description": "Selects distributionally matched context batches to align support sets with shifting streams.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 3
+      },
+      "url": "https://arxiv.org/abs/2606.11473",
+      "sameAs": "https://arxiv.org/abs/2606.11473",
+      "identifier": "https://doi.org/10.48550/arxiv.2606.11473",
+      "publication": "arXiv"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#paper-4",
+      "name": "Streaming Hierarchical Inference with Tabular Foundation Models",
+      "headline": "Streaming Hierarchical Inference with Tabular Foundation Models",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-streaming-tfms#dataset"
+      },
+      "about": "Streaming Adaptation & Bounded Context",
+      "description": "Introduces hierarchical streaming inference to scale TFMs across continuous streams.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 1
+      },
+      "url": "https://arxiv.org/abs/2609.07956",
+      "sameAs": "https://arxiv.org/abs/2609.07956",
+      "identifier": "https://doi.org/10.48550/arxiv.2609.07956",
+      "publication": "arXiv"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#paper-5",
+      "name": "Manifold-Aligned In-Context Learning: Hybrid Retrieval-Augmented Tabular Foundation Models for Ambient Intelligence",
+      "headline": "Manifold-Aligned In-Context Learning: Hybrid Retrieval-Augmented Tabular Foundation Models for Ambient Intelligence",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-streaming-tfms#dataset"
+      },
+      "about": "Streaming Adaptation & Bounded Context",
+      "description": "Combines a recent temporal anchor with NCA manifold retrieval under a fixed context budget on ambient-sensor streams.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 0
+      },
+      "url": "https://patrick.holthaus.info/publications/Zhang2026b.pdf",
+      "sameAs": "https://patrick.holthaus.info/publications/Zhang2026b.pdf",
+      "identifier": "https://doi.org/10.1109/jiot.2026.3720795",
+      "publication": "IEEE Internet of Things Journal"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#paper-6",
+      "name": "Rethinking Tabular Foundation Models On Data Streams",
+      "headline": "Rethinking Tabular Foundation Models On Data Streams",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-streaming-tfms#dataset"
+      },
+      "about": "Streaming Adaptation & Bounded Context",
+      "description": "Evaluates TFMs under prequential streaming protocols and identifies latency and adaptation bottlenecks.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 0
+      },
+      "url": "https://arxiv.org/abs/2610.05352",
+      "sameAs": "https://arxiv.org/abs/2610.05352",
+      "identifier": "https://doi.org/10.48550/arxiv.2610.05352",
+      "publication": "arXiv"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#paper-7",
+      "name": "Sparse Adaptation for In-Context Learning on Data Streams",
+      "headline": "Sparse Adaptation for In-Context Learning on Data Streams",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-streaming-tfms#dataset"
+      },
+      "about": "Streaming Adaptation & Bounded Context",
+      "description": "Reuses KV-caches between drift events and triggers class-proportional refits via prequential error and online micro-clustering.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 0
+      },
+      "url": "https://arxiv.org/abs/2611.33325",
+      "sameAs": "https://arxiv.org/abs/2611.33325",
+      "identifier": "https://doi.org/10.48550/arxiv.2611.33325",
+      "publication": "arXiv"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#paper-8",
+      "name": "Drift-Resilient TabPFN: In-Context Learning Temporal Distribution Shifts on Tabular Data",
+      "headline": "Drift-Resilient TabPFN: In-Context Learning Temporal Distribution Shifts on Tabular Data",
+      "datePublished": "2024",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-streaming-tfms#dataset"
+      },
+      "about": "Concept Drift, Recurring Drift & Continual Learning",
+      "description": "Pretrains TabPFN on synthetic temporal shifts for zero-shot in-context adaptation without parameter updates.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 77
+      },
+      "url": "https://arxiv.org/abs/2411.10634",
+      "sameAs": "https://arxiv.org/abs/2411.10634",
+      "identifier": "https://doi.org/10.52202/079017-3134",
+      "publication": "neural information processing systems",
+      "codeRepository": "https://github.com/automl/Drift-Resilient_TabPFN"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#paper-9",
+      "name": "Bridging Streaming Continual Learning via In-Context Large Tabular Models",
+      "headline": "Bridging Streaming Continual Learning via In-Context Large Tabular Models",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-streaming-tfms#dataset"
+      },
+      "about": "Concept Drift, Recurring Drift & Continual Learning",
+      "description": "Applies in-context learning with large tabular models to streaming continual learning without gradient updates.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 9
+      },
+      "url": "https://arxiv.org/abs/2512.11668",
+      "sameAs": "https://arxiv.org/abs/2512.11668",
+      "identifier": "https://doi.org/10.48550/arxiv.2512.11668",
+      "publication": "CEUR Workshop Proceedings"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#paper-10",
+      "name": "In-Context Adaptation to Concept Drift for Learned Database Operations",
+      "headline": "In-Context Adaptation to Concept Drift for Learned Database Operations",
+      "datePublished": "2025",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-streaming-tfms#dataset"
+      },
+      "about": "Concept Drift, Recurring Drift & Continual Learning",
+      "description": "Applies in-context adaptation to handle concept drift in learned database components over changing workloads.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 8
+      },
+      "url": "https://arxiv.org/abs/2505.04404",
+      "sameAs": "https://arxiv.org/abs/2505.04404",
+      "identifier": "https://doi.org/10.48550/arxiv.2505.04404",
+      "publication": "International Conference on Machine Learning",
+      "codeRepository": "https://github.com/zjiaqi725/FLAIR"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#paper-11",
+      "name": "Feature-aware Modulation for Learning from Temporal Tabular Data",
+      "headline": "Feature-aware Modulation for Learning from Temporal Tabular Data",
+      "datePublished": "2025",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-streaming-tfms#dataset"
+      },
+      "about": "Concept Drift, Recurring Drift & Continual Learning",
+      "description": "Modulates tabular representations at the feature level to track temporal shifts across sequential tables.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 7
+      },
+      "url": "https://arxiv.org/abs/2512.03678",
+      "sameAs": "https://arxiv.org/abs/2512.03678",
+      "identifier": "https://doi.org/10.52202/085713-5050",
+      "publication": "neural information processing systems",
+      "codeRepository": "https://github.com/LAMDA-Tabular/Tabular-Temporal-Modulation"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#paper-12",
+      "name": "Recall or Relearn? A Mixture of In-Context Experts for Recurring Concept Drift",
+      "headline": "Recall or Relearn? A Mixture of In-Context Experts for Recurring Concept Drift",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-streaming-tfms#dataset"
+      },
+      "about": "Concept Drift, Recurring Drift & Continual Learning",
+      "description": "Uses a mixture of in-context experts to detect recurring concept drift and reuse prior context memories.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 1
+      },
+      "url": "https://arxiv.org/abs/2610.36585",
+      "sameAs": "https://arxiv.org/abs/2610.36585",
+      "identifier": "https://doi.org/10.48550/arxiv.2610.36585",
+      "publication": "arXiv"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#paper-13",
+      "name": "NOMADD: Numerical Optimization of Models Adapting to Data Drift",
+      "headline": "NOMADD: Numerical Optimization of Models Adapting to Data Drift",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-streaming-tfms#dataset"
+      },
+      "about": "Concept Drift, Recurring Drift & Continual Learning",
+      "description": "Formulates numerical optimization procedures for adapting tabular models under data drift.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 0
+      },
+      "url": "https://arxiv.org/abs/2608.02845",
+      "sameAs": "https://arxiv.org/abs/2608.02845",
+      "identifier": "https://doi.org/10.48550/arxiv.2608.02845",
+      "publication": "arXiv"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#paper-14",
+      "name": "Coverage Beats Chronology: Distilling Tabular Foundation Models for Drifting, Rare-Event Financial Risk",
+      "headline": "Coverage Beats Chronology: Distilling Tabular Foundation Models for Drifting, Rare-Event Financial Risk",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-streaming-tfms#dataset"
+      },
+      "about": "Distillation & Deployment Under Drift",
+      "description": "Distills TabICLv2 into CPU trees on five drifting fraud streams (96% gain retention, 107x batched speedup); target coverage beats forward-chained chronology 6:1 on BAF.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 0
+      },
+      "url": "https://doi.org/10.1145/3858063.3858811",
+      "sameAs": "https://doi.org/10.1145/3858063.3858811",
+      "identifier": "https://doi.org/10.1145/3858063.3858811",
+      "publication": "ACM International Conference on AI in Finance (ICAIF)"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#paper-15",
+      "name": "Understanding the Limits of Deep Tabular Methods with Temporal Shift",
+      "headline": "Understanding the Limits of Deep Tabular Methods with Temporal Shift",
+      "datePublished": "2025",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-streaming-tfms#dataset"
+      },
+      "about": "Benchmarks, Generators & Theory",
+      "description": "Evaluates deep tabular models and TFMs under temporal shift and documents degradation relative to tree baselines.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 18
+      },
+      "url": "https://arxiv.org/abs/2502.20260",
+      "sameAs": "https://arxiv.org/abs/2502.20260",
+      "identifier": "https://doi.org/10.48550/arxiv.2502.20260",
+      "publication": "International Conference on Machine Learning",
+      "codeRepository": "https://github.com/LAMDA-Tabular/Tabular-Temporal-Shift"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#paper-16",
+      "name": "CaDrift: A Time-dependent Causal Generator of Drifting Data Streams",
+      "headline": "CaDrift: A Time-dependent Causal Generator of Drifting Data Streams",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-streaming-tfms#dataset"
+      },
+      "about": "Benchmarks, Generators & Theory",
+      "description": "Generates synthetic drifting data streams from time-dependent structural causal models for benchmarking.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 1
+      },
+      "url": "https://arxiv.org/abs/2602.20329",
+      "sameAs": "https://arxiv.org/abs/2602.20329",
+      "identifier": "https://doi.org/10.48550/arxiv.2602.20329",
+      "publication": "arXiv",
+      "codeRepository": "https://github.com/eduardovlb/CaDrift"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#paper-17",
+      "name": "Evaluating temporal robustness of tabular foundation models under real-world population drift in longitudinal health surveillance",
+      "headline": "Evaluating temporal robustness of tabular foundation models under real-world population drift in longitudinal health surveillance",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-streaming-tfms#dataset"
+      },
+      "about": "Benchmarks, Generators & Theory",
+      "description": "Benchmarks TabPFN, DR-TabPFN, XGBoost, and Adaptive Hoeffding Tree on 744,000 VIGITEL interviews (2006 to 2023) under population drift and feature dropout.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 0
+      },
+      "url": "https://doi.org/10.1016/j.imu.2026.101841",
+      "sameAs": "https://doi.org/10.1016/j.imu.2026.101841",
+      "identifier": "https://doi.org/10.1016/j.imu.2026.101841",
+      "publication": "Informatics in Medicine Unlocked"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#paper-18",
+      "name": "The Anatomy and Boundary of Adaptation under Temporal Tabular Shift",
+      "headline": "The Anatomy and Boundary of Adaptation under Temporal Tabular Shift",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-streaming-tfms#dataset"
+      },
+      "about": "Benchmarks, Generators & Theory",
+      "description": "Derives identifiability and projection walls for prequential adaptation of frozen TFMs and tests proxies on eight industrial streams.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 0
+      },
+      "url": "https://arxiv.org/abs/2609.12136",
+      "sameAs": "https://arxiv.org/abs/2609.12136",
+      "identifier": "https://doi.org/10.48550/arxiv.2609.12136",
+      "publication": "arXiv"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-1",
+      "name": "automl/Drift-Resilient_TabPFN",
+      "codeRepository": "https://github.com/automl/Drift-Resilient_TabPFN",
+      "url": "https://github.com/automl/Drift-Resilient_TabPFN",
+      "applicationCategory": "Paper Implementations",
+      "description": "Pretrains TabPFN on synthetic temporal shifts for zero-shot in-context adaptation without parameter updates.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 32
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-2",
+      "name": "LAMDA-Tabular/Tabular-Temporal-Modulation",
+      "codeRepository": "https://github.com/LAMDA-Tabular/Tabular-Temporal-Modulation",
+      "url": "https://github.com/LAMDA-Tabular/Tabular-Temporal-Modulation",
+      "applicationCategory": "Paper Implementations",
+      "description": "Modulates tabular representations at the feature level to track temporal shifts across sequential tables.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 16
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-3",
+      "name": "LAMDA-Tabular/Tabular-Temporal-Shift",
+      "codeRepository": "https://github.com/LAMDA-Tabular/Tabular-Temporal-Shift",
+      "url": "https://github.com/LAMDA-Tabular/Tabular-Temporal-Shift",
+      "applicationCategory": "Paper Implementations",
+      "description": "Evaluates deep tabular models and TFMs under temporal shift and documents degradation relative to tree baselines.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 15
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-4",
+      "name": "morcellinus/CURE-ICML-FMSD",
+      "codeRepository": "https://github.com/morcellinus/CURE-ICML-FMSD",
+      "url": "https://github.com/morcellinus/CURE-ICML-FMSD",
+      "applicationCategory": "Paper Implementations",
+      "description": "Manages fixed-size context windows for TFMs operating on nonstationary data streams.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 7
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-5",
+      "name": "zjiaqi725/FLAIR",
+      "codeRepository": "https://github.com/zjiaqi725/FLAIR",
+      "url": "https://github.com/zjiaqi725/FLAIR",
+      "applicationCategory": "Paper Implementations",
+      "description": "Applies in-context adaptation to handle concept drift in learned database components over changing workloads.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 6
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-6",
+      "name": "eduardovlb/CaDrift",
+      "codeRepository": "https://github.com/eduardovlb/CaDrift",
+      "url": "https://github.com/eduardovlb/CaDrift",
+      "applicationCategory": "Paper Implementations",
+      "description": "Generates synthetic drifting data streams from time-dependent structural causal models for benchmarking.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 3
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-7",
+      "name": "PriorLabs/TabPFN",
+      "codeRepository": "https://github.com/PriorLabs/TabPFN",
+      "url": "https://github.com/PriorLabs/TabPFN",
+      "applicationCategory": "Tabular Foundation Models & Benchmarks",
+      "description": "Prior-data fitted network for zero-shot tabular classification and regression, used as the primary backbone across streaming TFM studies.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 8628
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-8",
+      "name": "soda-inria/tabicl",
+      "codeRepository": "https://github.com/soda-inria/tabicl",
+      "url": "https://github.com/soda-inria/tabicl",
+      "applicationCategory": "Tabular Foundation Models & Benchmarks",
+      "description": "Open tabular foundation model (TabICL / TabICLv2) for scalable in-context learning on large tables and distilled streaming pipelines.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 1548
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-9",
+      "name": "LAMDA-Tabular/TALENT",
+      "codeRepository": "https://github.com/LAMDA-Tabular/TALENT",
+      "url": "https://github.com/LAMDA-Tabular/TALENT",
+      "applicationCategory": "Tabular Foundation Models & Benchmarks",
+      "description": "Tabular deep learning toolkit and benchmark covering 35+ deep models, TFMs, and temporal-shift evaluation utilities.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 873
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-10",
+      "name": "NVIDIA/structured-data-models",
+      "codeRepository": "https://github.com/NVIDIA/structured-data-models",
+      "url": "https://github.com/NVIDIA/structured-data-models",
+      "applicationCategory": "Tabular Foundation Models & Benchmarks",
+      "description": "NVIDIA's collection of foundation models and tools for structured and tabular data.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 567
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-11",
+      "name": "PriorLabs/tabpfn-time-series",
+      "codeRepository": "https://github.com/PriorLabs/tabpfn-time-series",
+      "url": "https://github.com/PriorLabs/tabpfn-time-series",
+      "applicationCategory": "Tabular Foundation Models & Benchmarks",
+      "description": "Zero-shot time-series forecasting built on TabPFN via tabular feature representations.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 484
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-12",
+      "name": "autogluon/tabarena",
+      "codeRepository": "https://github.com/autogluon/tabarena",
+      "url": "https://github.com/autogluon/tabarena",
+      "applicationCategory": "Tabular Foundation Models & Benchmarks",
+      "description": "Living benchmark for tabular machine learning comparing TFMs, gradient-boosted trees, and neural baselines.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 385
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-13",
+      "name": "PriorLabs/tabpfn-extensions",
+      "codeRepository": "https://github.com/PriorLabs/tabpfn-extensions",
+      "url": "https://github.com/PriorLabs/tabpfn-extensions",
+      "applicationCategory": "Tabular Foundation Models & Benchmarks",
+      "description": "Community extensions for TabPFN including post-hoc ensembling, interpretability, and adaptation utilities.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 349
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-14",
+      "name": "layer6ai-labs/TabDPT-inference",
+      "codeRepository": "https://github.com/layer6ai-labs/TabDPT-inference",
+      "url": "https://github.com/layer6ai-labs/TabDPT-inference",
+      "applicationCategory": "Tabular Foundation Models & Benchmarks",
+      "description": "Inference code for TabDPT, a tabular foundation model pretrained with retrieval-based in-context learning on real data.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 132
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-15",
+      "name": "yandex-research/tabred",
+      "codeRepository": "https://github.com/yandex-research/tabred",
+      "url": "https://github.com/yandex-research/tabred",
+      "applicationCategory": "Tabular Foundation Models & Benchmarks",
+      "description": "Industry-grade tabular benchmark (ICLR 2025) featuring time-based splits to evaluate temporal distribution shift.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 100
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-16",
+      "name": "online-ml/river",
+      "codeRepository": "https://github.com/online-ml/river",
+      "url": "https://github.com/online-ml/river",
+      "applicationCategory": "Streaming ML & Concept Drift Frameworks",
+      "description": "Python library for online machine learning, concept drift detectors (ADWIN, KSWIN, Page-Hinkley), and prequential evaluation.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 6149
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-17",
+      "name": "Waikato/moa",
+      "codeRepository": "https://github.com/Waikato/moa",
+      "url": "https://github.com/Waikato/moa",
+      "applicationCategory": "Streaming ML & Concept Drift Frameworks",
+      "description": "Massive Online Analysis framework in Java for evolving data stream mining, drift generators, and prequential benchmarks.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 671
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-18",
+      "name": "selimfirat/pysad",
+      "codeRepository": "https://github.com/selimfirat/pysad",
+      "url": "https://github.com/selimfirat/pysad",
+      "applicationCategory": "Streaming ML & Concept Drift Frameworks",
+      "description": "Python framework for streaming anomaly detection with 50+ online univariate and multivariate detectors, drift handling, probability calibration, and prequential evaluation.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 327
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-19",
+      "name": "adaptive-machine-learning/CapyMOA",
+      "codeRepository": "https://github.com/adaptive-machine-learning/CapyMOA",
+      "url": "https://github.com/adaptive-machine-learning/CapyMOA",
+      "applicationCategory": "Streaming ML & Concept Drift Frameworks",
+      "description": "Python streaming ML library wrapping MOA and PyTorch models for prequential evaluation, drift handling, and continual stream learning.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 154
+      }
+    }
+  ]
+}

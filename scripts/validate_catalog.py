@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Catalog integrity validator for awesome-streaming-tfms.
+Generic catalog integrity validator for awesome-research-engine repositories.
 
 Checks:
 1. Offline schema and cross-file consistency across papers.json, repos.json,
@@ -24,14 +24,43 @@ import urllib.request
 from pathlib import Path
 from typing import Any, Dict, List, Tuple
 
-USER_AGENT = "Mozilla/5.0 (compatible; awesome-streaming-tfms-ci/1.0)"
-BOT_BLOCKED_HOSTS = ("dl.acm.org", "ieeexplore.ieee.org", "link.springer.com", "onlinelibrary.wiley.com")
+USER_AGENT = "Mozilla/5.0 (compatible; awesome-research-engine-ci/1.0)"
 
 
 def normalize_title(text: str) -> str:
     text = html.unescape(text or "")
     text = re.sub(r"[^a-z0-9]+", " ", text.lower())
     return re.sub(r"\s+", " ", text).strip()
+
+
+AI_TELL_PATTERNS = [
+    r"\bdelve(?:s|d|ing)?\b",
+    r"\bunderscore(?:s|d|ing)?\b",
+    r"\bintricate\b",
+    r"\btapestry\b",
+    r"\btestament\b",
+    r"\bpivotal\b",
+    r"\bshowcase(?:s|d|ing)?\b",
+    r"\bfoster(?:s|ed|ing)?\b",
+    r"\bseamless(?:ly)?\b",
+    r"\bgroundbreaking\b",
+    r"\brevolutioniz(?:e|es|ed|ing)\b",
+    r"\bpaves the way\b",
+    r"\bsheds light\b",
+    r"\bparamount importance\b",
+    r"\bbridges the gap\b",
+    r"\bin recent years\b",
+    r"\bit is worth noting\b",
+]
+
+
+def _check_prose_hygiene(label: str, text: str, warnings: List[str]) -> None:
+    if "\u2014" in text:
+        warnings.append(f"{label}: contains em-dash (academic-humanizer rule)")
+    for pat in AI_TELL_PATTERNS:
+        m = re.search(pat, text, flags=re.IGNORECASE)
+        if m:
+            warnings.append(f"{label}: AI-tell phrase '{m.group(0)}' (academic-humanizer rule)")
 
 
 def validate_offline(repo_root: Path) -> Tuple[List[str], List[str]]:
@@ -54,7 +83,6 @@ def validate_offline(repo_root: Path) -> Tuple[List[str], List[str]]:
     bib_text = bib_path.read_text(encoding="utf-8")
     readme_text = readme_path.read_text(encoding="utf-8")
 
-    # 1. Validate papers.json
     seen_keys = set()
     req_paper_fields = ("key", "title", "authors", "year", "citations", "url", "category", "summary")
     for idx, item in enumerate(papers):
@@ -68,12 +96,10 @@ def validate_offline(repo_root: Path) -> Tuple[List[str], List[str]]:
         for field in req_paper_fields:
             if field not in item or item[field] is None or item[field] == "":
                 errors.append(f"papers.json[{k}]: missing or empty '{field}'")
-        if "—" in (item.get("summary") or ""):
-            warnings.append(f"papers.json[{k}]: summary contains em-dash")
+        _check_prose_hygiene(f"papers.json[{k}]", item.get("summary") or "", warnings)
         if item.get("title") and item["title"] not in readme_text:
             errors.append(f"README.md missing paper title for '{k}': {item['title']}")
 
-    # 2. Validate repos.json
     seen_slugs = set()
     req_repo_fields = ("slug", "url", "stars", "stars_human", "category", "description")
     for idx, item in enumerate(repos):
@@ -90,12 +116,10 @@ def validate_offline(repo_root: Path) -> Tuple[List[str], List[str]]:
         if slug not in readme_text:
             errors.append(f"README.md missing repository slug '{slug}'")
 
-    # 3. Validate BibTeX entry count
     bib_entries = re.findall(r"^@[a-zA-Z]+\{", bib_text, flags=re.MULTILINE)
     if len(bib_entries) != len(papers):
         errors.append(f"papers.bib has {len(bib_entries)} entries, expected {len(papers)} from papers.json")
 
-    # 4. Validate README header badge counts
     m_papers = re.search(r"img\.shields\.io/badge/papers-(\d+)-", readme_text)
     if not m_papers or int(m_papers.group(1)) != len(papers):
         errors.append(f"README.md papers badge mismatch (badge={m_papers.group(1) if m_papers else 'missing'}, papers.json={len(papers)})")
@@ -104,8 +128,35 @@ def validate_offline(repo_root: Path) -> Tuple[List[str], List[str]]:
     if not m_repos or int(m_repos.group(1)) != len(repos):
         errors.append(f"README.md repos badge mismatch (badge={m_repos.group(1) if m_repos else 'missing'}, repos.json={len(repos)})")
 
-    if "—" in readme_text:
-        warnings.append("README.md contains an em-dash character")
+    _check_prose_hygiene("README.md", readme_text, warnings)
+
+    # Validate SEO / AEO artifacts when present
+    llms_path = repo_root / "llms.txt"
+    llms_full_path = repo_root / "llms-full.txt"
+    jsonld_path = repo_root / "catalog.jsonld"
+    if llms_path.exists():
+        llms_text = llms_path.read_text(encoding="utf-8")
+        if not llms_text.strip().startswith("# "):
+            errors.append("llms.txt must start with a Markdown H1 title")
+        if "llms-full.txt" not in llms_text:
+            warnings.append("llms.txt does not link to llms-full.txt")
+    if llms_full_path.exists():
+        full_text = llms_full_path.read_text(encoding="utf-8")
+        for item in papers:
+            if item.get("title") and item["title"] not in full_text:
+                errors.append(f"llms-full.txt missing paper title: {item['title']}")
+    if jsonld_path.exists():
+        try:
+            graph_doc = json.loads(jsonld_path.read_text(encoding="utf-8"))
+            nodes = graph_doc.get("@graph", [])
+            n_articles = sum(1 for n in nodes if n.get("@type") == "ScholarlyArticle")
+            n_software = sum(1 for n in nodes if n.get("@type") == "SoftwareSourceCode")
+            if n_articles != len(papers):
+                errors.append(f"catalog.jsonld has {n_articles} ScholarlyArticle nodes, expected {len(papers)}")
+            if n_software != len(repos):
+                errors.append(f"catalog.jsonld has {n_software} SoftwareSourceCode nodes, expected {len(repos)}")
+        except Exception as exc:
+            errors.append(f"catalog.jsonld invalid JSON: {exc}")
 
     return errors, warnings
 
@@ -114,8 +165,7 @@ def http_get(url: str, headers: Dict[str, str], timeout: int = 15) -> Tuple[int,
     req = urllib.request.Request(url, headers=headers)
     try:
         with urllib.request.urlopen(req, timeout=timeout) as resp:
-            body = resp.read(65536).decode("utf-8", errors="replace")
-            return resp.status, body
+            return resp.status, resp.read(65536).decode("utf-8", errors="replace")
     except urllib.error.HTTPError as e:
         return e.code, ""
     except Exception:
@@ -136,7 +186,6 @@ def validate_live_links(repo_root: Path, delay: float = 0.25) -> Tuple[List[str]
     if gh_token:
         gh_headers["Authorization"] = f"Bearer {gh_token}"
 
-    # 1. Verify arXiv IDs and exact title agreement
     for p in papers:
         arxiv_id = p.get("arxiv_id")
         if not arxiv_id:
@@ -163,14 +212,12 @@ def validate_live_links(repo_root: Path, delay: float = 0.25) -> Tuple[List[str]
             warnings.append(f"arXiv {arxiv_id} transient response HTTP {code}")
         time.sleep(delay)
 
-    # 2. Verify GitHub repositories via API
     for r in repos:
         slug = r.get("slug", "")
         if not slug:
             continue
         stats["repos_checked"] += 1
-        api_url = f"https://api.github.com/repos/{slug}"
-        code, _ = http_get(api_url, gh_headers)
+        code, _ = http_get(f"https://api.github.com/repos/{slug}", gh_headers)
         if code == 200:
             stats["repos_ok"] += 1
         elif code in (404, 410):
@@ -183,10 +230,10 @@ def validate_live_links(repo_root: Path, delay: float = 0.25) -> Tuple[List[str]
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Validate awesome-streaming-tfms catalog integrity")
+    parser = argparse.ArgumentParser(description="Validate awesome-list catalog integrity")
     parser.add_argument("--root", default=".", help="Repository root directory")
-    parser.add_argument("--check-links", action="store_true", help="Run live arXiv title and GitHub repository checks")
-    parser.add_argument("--summary-file", default=None, help="Optional Markdown file to append summary (e.g. GITHUB_STEP_SUMMARY)")
+    parser.add_argument("--check-links", action="store_true", help="Run live arXiv title and GitHub repo checks")
+    parser.add_argument("--summary-file", default=None, help="Optional Markdown file to append summary")
     args = parser.parse_args()
 
     repo_root = Path(args.root).resolve()
@@ -205,12 +252,8 @@ def main() -> int:
         f"- **Warnings:** {len(warnings)}",
     ]
     if args.check_links:
-        summary_lines.append(
-            f"- **arXiv title checks:** {live_stats.get('arxiv_ok', 0)}/{live_stats.get('arxiv_checked', 0)} matched"
-        )
-        summary_lines.append(
-            f"- **GitHub repo checks:** {live_stats.get('repos_ok', 0)}/{live_stats.get('repos_checked', 0)} reachable"
-        )
+        summary_lines.append(f"- **arXiv title checks:** {live_stats.get('arxiv_ok', 0)}/{live_stats.get('arxiv_checked', 0)} matched")
+        summary_lines.append(f"- **GitHub repo checks:** {live_stats.get('repos_ok', 0)}/{live_stats.get('repos_checked', 0)} reachable")
 
     if errors:
         summary_lines.extend(["", "### Errors", ""])

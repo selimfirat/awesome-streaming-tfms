@@ -7,6 +7,9 @@ on:
       - papers.json
       - repos.json
       - papers.bib
+      - llms.txt
+      - llms-full.txt
+      - catalog.jsonld
       - "scripts/**"
   push:
     branches: [main]
@@ -15,6 +18,9 @@ on:
       - papers.json
       - repos.json
       - papers.bib
+      - llms.txt
+      - llms-full.txt
+      - catalog.jsonld
       - "scripts/**"
   schedule:
     - cron: "15 10 * * 1"
@@ -43,7 +49,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Validate catalog structure, arXiv titles, and GitHub repositories
+      - name: Validate catalog structure, AEO files, arXiv titles, and GitHub repositories
         id: check
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
