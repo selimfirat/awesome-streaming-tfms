@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://awesome.re"><img src="https://img.shields.io/badge/awesome-streaming%20TFMs-0F766E?style=flat-square&labelColor=111827" alt="Awesome Streaming TFMs"></a>
   <a href="#papers"><img src="https://img.shields.io/badge/papers-18-0F766E?style=flat-square&labelColor=111827" alt="Papers"></a>
-  <a href="#open-source-repositories"><img src="https://img.shields.io/badge/repos-17-0F766E?style=flat-square&labelColor=111827" alt="Open-Source Repositories"></a>
+  <a href="#open-source-repositories"><img src="https://img.shields.io/badge/repos-18-0F766E?style=flat-square&labelColor=111827" alt="Open-Source Repositories"></a>
   <a href="#weekly-updates"><img src="https://img.shields.io/badge/updated-2026--12--13-0F766E?style=flat-square&labelColor=111827" alt="Last Updated"></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-CC0--1.0-0F766E?style=flat-square&labelColor=111827" alt="License: CC0-1.0"></a>
 </p>
@@ -19,7 +19,7 @@ A weekly-updated bibliography of research on **Tabular Foundation Models (TFMs)*
   - [Concept Drift, Recurring Drift & Continual Learning](#concept-drift-recurring-drift--continual-learning) (6)
   - [Distillation & Deployment Under Drift](#distillation--deployment-under-drift) (1)
   - [Benchmarks, Generators & Theory](#benchmarks-generators--theory) (4)
-- [Open-Source Repositories](#open-source-repositories) (17)
+- [Open-Source Repositories](#open-source-repositories) (18)
   - [Paper Implementations](#paper-implementations)
   - [Tabular Foundation Models & Benchmarks](#tabular-foundation-models--benchmarks)
   - [Streaming ML & Concept Drift Frameworks](#streaming-ml--concept-drift-frameworks)
@@ -102,6 +102,7 @@ Open-source implementations from the included papers alongside core tabular foun
 | :--- | :--- | :---: |
 | [**online-ml/river**](https://github.com/online-ml/river) | Python library for online machine learning, concept drift detectors (ADWIN, KSWIN, Page-Hinkley), and prequential evaluation. | [![★ 6.1k](https://img.shields.io/badge/%E2%98%85-6.1k-0F766E?style=flat-square&labelColor=111827)](https://github.com/online-ml/river/stargazers) |
 | [**Waikato/moa**](https://github.com/Waikato/moa) | Massive Online Analysis framework in Java for evolving data stream mining, drift generators, and prequential benchmarks. | [![★ 671](https://img.shields.io/badge/%E2%98%85-671-0F766E?style=flat-square&labelColor=111827)](https://github.com/Waikato/moa/stargazers) |
+| [**selimfirat/pysad**](https://github.com/selimfirat/pysad) | Python framework for streaming anomaly detection with 50+ online univariate and multivariate detectors, drift handling, probability calibration, and prequential evaluation. | [![★ 327](https://img.shields.io/badge/%E2%98%85-327-0F766E?style=flat-square&labelColor=111827)](https://github.com/selimfirat/pysad/stargazers) |
 | [**adaptive-machine-learning/CapyMOA**](https://github.com/adaptive-machine-learning/CapyMOA) | Python streaming ML library wrapping MOA and PyTorch models for prequential evaluation, drift handling, and continual stream learning. | [![★ 154](https://img.shields.io/badge/%E2%98%85-154-0F766E?style=flat-square&labelColor=111827)](https://github.com/adaptive-machine-learning/CapyMOA/stargazers) |
 
 ## Scope and Inclusion Criteria

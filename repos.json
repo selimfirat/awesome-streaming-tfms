@@ -176,6 +176,17 @@
     "description": "Massive Online Analysis framework in Java for evolving data stream mining, drift generators, and prequential benchmarks."
   },
   {
+    "slug": "selimfirat/pysad",
+    "url": "https://github.com/selimfirat/pysad",
+    "stars": 327,
+    "stars_human": "327",
+    "category": "Streaming ML & Concept Drift Frameworks",
+    "paper_key": null,
+    "paper_name": "",
+    "paper_url": "",
+    "description": "Python framework for streaming anomaly detection with 50+ online univariate and multivariate detectors, drift handling, probability calibration, and prequential evaluation."
+  },
+  {
     "slug": "adaptive-machine-learning/CapyMOA",
     "url": "https://github.com/adaptive-machine-learning/CapyMOA",
     "stars": 154,
