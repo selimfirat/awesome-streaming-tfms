@@ -44,11 +44,10 @@
   <circle cx="1150" cy="142" r="4.5" fill="#F59E0B"/>
 
   <!-- Left brand accent bar -->
-  <rect x="52" y="54" width="6" height="152" rx="3" fill="#0F766E"/>
+  <rect x="52" y="64" width="6" height="132" rx="3" fill="#0F766E"/>
 
   <!-- Typography -->
-  <text x="80" y="92" fill="#14B8A6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="600" letter-spacing="2.2">LITERATURE TRACKER · TABULAR IN-CONTEXT LEARNING</text>
-  <text x="80" y="144" fill="#F9FAFB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-0.5">Awesome Streaming TFMs</text>
-  <text x="80" y="182" fill="#9CA3AF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18">Tabular foundation models under data streams, concept drift, and temporal shift.</text>
-  <text x="80" y="212" fill="#6B7280" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">Deep Stream Teal #0F766E  ·  Slate #111827  ·  Drift Amber #D97706</text>
+  <text x="80" y="98" fill="#14B8A6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="600" letter-spacing="2.2">LITERATURE TRACKER · TABULAR IN-CONTEXT LEARNING</text>
+  <text x="80" y="150" fill="#F9FAFB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-0.5">Awesome Streaming TFMs</text>
+  <text x="80" y="188" fill="#9CA3AF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18">Tabular foundation models under data streams, concept drift, and temporal shift.</text>
 </svg>
