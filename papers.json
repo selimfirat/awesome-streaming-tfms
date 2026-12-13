@@ -1,0 +1,372 @@
+[
+  {
+    "key": "arxiv:2606.18677",
+    "short_name": "CURE",
+    "title": "Bounded Context Management for Tabular Foundation Models on Stream Learning",
+    "authors": [
+      "Lee, Jinmo",
+      "Doyun Choi",
+      "Choi, Moongi",
+      "Jaemin Yoo"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "arxiv_id": "2606.18677",
+    "doi": "10.48550/arxiv.2606.18677",
+    "url": "https://arxiv.org/abs/2606.18677",
+    "pdf_url": "https://arxiv.org/pdf/2606.18677",
+    "category": "Streaming Adaptation & Bounded Context",
+    "summary": "Bounded context management for tabular foundation models on evolving data streams.",
+    "is_core_seed": true
+  },
+  {
+    "key": "arxiv:2606.11473",
+    "short_name": "CRUMB",
+    "title": "CRUMB: Efficient Prior Fitted Network Inference via Distributionally Matched Context Batching",
+    "authors": [
+      "Jamie Heredge",
+      "Mattia J. Villani",
+      "Pranav Deshpande",
+      "Akshay Seshadri",
+      "Niraj Kumar"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "arxiv_id": "2606.11473",
+    "doi": "10.48550/arxiv.2606.11473",
+    "url": "https://arxiv.org/abs/2606.11473",
+    "pdf_url": "https://arxiv.org/pdf/2606.11473",
+    "category": "Streaming Adaptation & Bounded Context",
+    "summary": "Distributionally matched context batching to maintain representative in-context sets under streaming shifts.",
+    "is_core_seed": true
+  },
+  {
+    "key": "arxiv:2502.16840",
+    "short_name": "DualFIFO",
+    "title": "In-context Learning of Evolving Data Streams with Tabular Foundational Models",
+    "authors": [
+      "Afonso Lourenço",
+      "João Manuel Portela da Gama",
+      "Eric Poe Xing",
+      "Goreti Marreiros"
+    ],
+    "year": 2026,
+    "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+    "arxiv_id": "2502.16840",
+    "doi": "10.1145/3770854.3780305",
+    "url": "https://arxiv.org/abs/2502.16840",
+    "pdf_url": "https://arxiv.org/pdf/2502.16840",
+    "category": "Streaming Adaptation & Bounded Context",
+    "summary": "Dual-buffer FIFO context management enabling in-context learning of evolving data streams with tabular foundation models.",
+    "is_core_seed": true
+  },
+  {
+    "key": "doi:10.1109/jiot.2026.3720795",
+    "short_name": "Manifold-Aligned ICL",
+    "title": "Manifold-Aligned In-Context Learning: Hybrid Retrieval-Augmented Tabular Foundation Models for Ambient Intelligence",
+    "authors": [
+      "Baobing Zhang",
+      "Sehrish Rafique",
+      "Mohamad Reza Shahabian Alashti",
+      "Shadiya Alingal Meethal",
+      "Vignesh Velmurugan",
+      "Patrick Holthaus",
+      "Gabriella Lakatos",
+      "Angela Dickinson",
+      "Farshid Amirabdollahian"
+    ],
+    "year": 2026,
+    "venue": "IEEE Internet of Things Journal",
+    "arxiv_id": null,
+    "doi": "10.1109/jiot.2026.3720795",
+    "url": "https://patrick.holthaus.info/publications/Zhang2026b.pdf",
+    "pdf_url": "https://patrick.holthaus.info/publications/Zhang2026b.pdf",
+    "category": "Streaming Adaptation & Bounded Context",
+    "summary": "Hybrid temporal-anchor and NCA manifold-retrieval TFM inference under fixed context budgets for nonstationary ambient-sensor streams.",
+    "is_core_seed": false
+  },
+  {
+    "key": "arxiv:2610.05352",
+    "short_name": "Rethinking TFMs on Data Streams",
+    "title": "Rethinking Tabular Foundation Models On Data Streams",
+    "authors": [
+      "Nilesh Verma",
+      "Daniel Nowak Assis",
+      "Afonso Lourenço",
+      "Albert Bifet",
+      "Bernhard Pfahringer",
+      "Maroua Bahri",
+      "Nick Lim"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "arxiv_id": "2610.05352",
+    "doi": "10.48550/arxiv.2610.05352",
+    "url": "https://arxiv.org/abs/2610.05352",
+    "pdf_url": "https://arxiv.org/pdf/2610.05352",
+    "category": "Streaming Adaptation & Bounded Context",
+    "summary": "Critically evaluates tabular foundation models in prequential streaming settings and examines practical bottlenecks for online deployment.",
+    "is_core_seed": true
+  },
+  {
+    "key": "arxiv:2611.33325",
+    "short_name": "SAIL",
+    "title": "Sparse Adaptation for In-Context Learning on Data Streams",
+    "authors": [
+      "J. Neves",
+      "Afonso Lourenço",
+      "Lizy K. John",
+      "Eric Poe Xing",
+      "João Gama"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "arxiv_id": "2611.33325",
+    "doi": "10.48550/arxiv.2611.33325",
+    "url": "https://arxiv.org/abs/2611.33325",
+    "pdf_url": "https://arxiv.org/pdf/2611.33325",
+    "category": "Streaming Adaptation & Bounded Context",
+    "summary": "Sparse TFM adaptation reusing KV-caches between drift events, guided by prequential error monitoring and online class-specific micro-clustering.",
+    "is_core_seed": false
+  },
+  {
+    "key": "arxiv:2609.07956",
+    "short_name": "HINT",
+    "title": "Streaming Hierarchical Inference with Tabular Foundation Models",
+    "authors": [
+      "Vítor Crista",
+      "Afonso Lourenço",
+      "Diogo Martinho",
+      "Goreti Marreiros"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "arxiv_id": "2609.07956",
+    "doi": "10.48550/arxiv.2609.07956",
+    "url": "https://arxiv.org/abs/2609.07956",
+    "pdf_url": "https://arxiv.org/pdf/2609.07956",
+    "category": "Streaming Adaptation & Bounded Context",
+    "summary": "Streaming hierarchical inference architecture for scaling tabular foundation models on continuous streams.",
+    "is_core_seed": true
+  },
+  {
+    "key": "arxiv:2512.11668",
+    "short_name": "Bridging Streaming Continual Learning",
+    "title": "Bridging Streaming Continual Learning via In-Context Large Tabular Models",
+    "authors": [
+      "Afonso Lourenço",
+      "João Manuel Portela da Gama",
+      "Eric Poe Xing",
+      "Goreti Marreiros"
+    ],
+    "year": 2026,
+    "venue": "CEUR Workshop Proceedings",
+    "arxiv_id": "2512.11668",
+    "doi": "10.48550/arxiv.2512.11668",
+    "url": "https://arxiv.org/abs/2512.11668",
+    "pdf_url": "https://arxiv.org/pdf/2512.11668",
+    "category": "Concept Drift, Recurring Drift & Continual Learning",
+    "summary": "Bridges streaming continual learning via in-context learning with large tabular models without gradient-based parameter updates.",
+    "is_core_seed": true
+  },
+  {
+    "key": "arxiv:2608.02845",
+    "short_name": "NOMADD",
+    "title": "NOMADD: Numerical Optimization of Models Adapting to Data Drift",
+    "authors": [
+      "Swapn Shah",
+      "Keith Burghardt"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "arxiv_id": "2608.02845",
+    "doi": "10.48550/arxiv.2608.02845",
+    "url": "https://arxiv.org/abs/2608.02845",
+    "pdf_url": "https://arxiv.org/pdf/2608.02845",
+    "category": "Concept Drift, Recurring Drift & Continual Learning",
+    "summary": "Numerical optimization framework for adapting tabular models to evolving data drift.",
+    "is_core_seed": true
+  },
+  {
+    "key": "arxiv:2610.36585",
+    "short_name": "MICE",
+    "title": "Recall or Relearn? A Mixture of In-Context Experts for Recurring Concept Drift",
+    "authors": [
+      "Zhangkai Wu",
+      "Xu Zhang",
+      "Zhihong Cui",
+      "Yiqi Wang",
+      "Yi Zhang"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "arxiv_id": "2610.36585",
+    "doi": "10.48550/arxiv.2610.36585",
+    "url": "https://arxiv.org/abs/2610.36585",
+    "pdf_url": "https://arxiv.org/pdf/2610.36585",
+    "category": "Concept Drift, Recurring Drift & Continual Learning",
+    "summary": "Mixture of in-context experts designed specifically to detect and reuse contexts across recurring concept drift.",
+    "is_core_seed": true
+  },
+  {
+    "key": "arxiv:2512.03678",
+    "short_name": "Feature-aware Modulation",
+    "title": "Feature-aware Modulation for Learning from Temporal Tabular Data",
+    "authors": [
+      "Hao-Run Cai",
+      "Han-Jia Ye"
+    ],
+    "year": 2025,
+    "venue": "neural information processing systems",
+    "arxiv_id": "2512.03678",
+    "doi": "10.52202/085713-5050",
+    "url": "https://arxiv.org/abs/2512.03678",
+    "pdf_url": "https://arxiv.org/pdf/2512.03678",
+    "category": "Concept Drift, Recurring Drift & Continual Learning",
+    "summary": "Feature-aware modulation mechanisms for adapting tabular models to temporal tabular data.",
+    "is_core_seed": true
+  },
+  {
+    "key": "arxiv:2505.04404",
+    "short_name": "FLAIR",
+    "title": "In-Context Adaptation to Concept Drift for Learned Database Operations",
+    "authors": [
+      "Jiaqi Zhu",
+      "Shaofeng Cai",
+      "Yanyan Shen",
+      "Gang Chen",
+      "Fang Yi Deng",
+      "Beng Chin Ooi"
+    ],
+    "year": 2025,
+    "venue": "International Conference on Machine Learning",
+    "arxiv_id": "2505.04404",
+    "doi": "10.48550/arxiv.2505.04404",
+    "url": "https://arxiv.org/abs/2505.04404",
+    "pdf_url": "https://arxiv.org/pdf/2505.04404",
+    "category": "Concept Drift, Recurring Drift & Continual Learning",
+    "summary": "In-context adaptation to concept drift for learned database workloads and dynamic tabular systems.",
+    "is_core_seed": true
+  },
+  {
+    "key": "arxiv:2411.10634",
+    "short_name": "Drift-Resilient TabPFN",
+    "title": "Drift-Resilient TabPFN: In-Context Learning Temporal Distribution Shifts on Tabular Data",
+    "authors": [
+      "Kai Helli",
+      "David Schnurr",
+      "Noah Hollmann",
+      "Samuel Müller",
+      "Frank Hutter"
+    ],
+    "year": 2024,
+    "venue": "neural information processing systems",
+    "arxiv_id": "2411.10634",
+    "doi": "10.52202/079017-3134",
+    "url": "https://arxiv.org/abs/2411.10634",
+    "pdf_url": "https://arxiv.org/pdf/2411.10634",
+    "category": "Concept Drift, Recurring Drift & Continual Learning",
+    "summary": "Pretrains TabPFN on synthetic temporal distribution shifts to enable zero-shot in-context adaptation to drifting tabular data.",
+    "is_core_seed": true
+  },
+  {
+    "key": "doi:10.1145/3858063.3858811",
+    "short_name": "Coverage Beats Chronology",
+    "title": "Coverage Beats Chronology: Distilling Tabular Foundation Models for Drifting, Rare-Event Financial Risk",
+    "authors": [
+      "Tian Qin"
+    ],
+    "year": 2026,
+    "venue": "ACM International Conference on AI in Finance (ICAIF)",
+    "arxiv_id": null,
+    "doi": "10.1145/3858063.3858811",
+    "url": "https://doi.org/10.1145/3858063.3858811",
+    "pdf_url": "",
+    "category": "Distillation & Deployment Under Drift",
+    "summary": "Distills TabICLv2 into CPU-ready trees across five drifting fraud streams (retaining 96% incremental gain at 107x speedup) and shows target coverage beats forward-chained chronology 6:1.",
+    "is_core_seed": false
+  },
+  {
+    "key": "arxiv:2602.20329",
+    "short_name": "CaDrift",
+    "title": "CaDrift: A Time-dependent Causal Generator of Drifting Data Streams",
+    "authors": [
+      "Eduardo Victor Lima Barboza",
+      "Jean Paul Barddal",
+      "Robert Sabourin",
+      "Rafael M. O. Cruz"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "arxiv_id": "2602.20329",
+    "doi": "10.48550/arxiv.2602.20329",
+    "url": "https://arxiv.org/abs/2602.20329",
+    "pdf_url": "https://arxiv.org/pdf/2602.20329",
+    "category": "Benchmarks, Generators & Theory",
+    "summary": "Time-dependent causal generator for synthesizing realistic drifting data streams to benchmark streaming tabular models.",
+    "is_core_seed": true
+  },
+  {
+    "key": "doi:10.1016/j.imu.2026.101841",
+    "short_name": "Temporal Robustness in Health Surveillance",
+    "title": "Evaluating temporal robustness of tabular foundation models under real-world population drift in longitudinal health surveillance",
+    "authors": [
+      "Guilherme Dal Bianco",
+      "João Marcos Campos",
+      "Regina Bernal",
+      "Crizian Saar Gomes",
+      "Déborah Carvalho Malta",
+      "Leonardo Chaves Dutra da Rocha",
+      "Jussara Marques Almeida",
+      "Marcos André Gonçalves"
+    ],
+    "year": 2026,
+    "venue": "Informatics in Medicine Unlocked",
+    "arxiv_id": null,
+    "doi": "10.1016/j.imu.2026.101841",
+    "url": "https://doi.org/10.1016/j.imu.2026.101841",
+    "pdf_url": "",
+    "category": "Benchmarks, Generators & Theory",
+    "summary": "18-year longitudinal benchmark (744K VIGITEL interviews) comparing TabPFN, DR-TabPFN, XGBoost, and Adaptive Hoeffding Tree under real-world population drift.",
+    "is_core_seed": false
+  },
+  {
+    "key": "arxiv:2609.12136",
+    "short_name": "Anatomy and Boundary of Adaptation",
+    "title": "The Anatomy and Boundary of Adaptation under Temporal Tabular Shift",
+    "authors": [
+      "Tianyu Wang",
+      "Xi Vincent Wang",
+      "Lihui Wang",
+      "Mian Li",
+      "Zhihao Liu"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "arxiv_id": "2609.12136",
+    "doi": "10.48550/arxiv.2609.12136",
+    "url": "https://arxiv.org/abs/2609.12136",
+    "pdf_url": "https://arxiv.org/pdf/2609.12136",
+    "category": "Benchmarks, Generators & Theory",
+    "summary": "Diagnostic anatomy and theoretical identifiability/projection walls for prequential adaptation of frozen TFMs under temporal tabular shift.",
+    "is_core_seed": false
+  },
+  {
+    "key": "arxiv:2502.20260",
+    "short_name": "Limits of Deep Tabular Methods with Temporal Shift",
+    "title": "Understanding the Limits of Deep Tabular Methods with Temporal Shift",
+    "authors": [
+      "Hao-Run Cai",
+      "Han-Jia Ye"
+    ],
+    "year": 2025,
+    "venue": "International Conference on Machine Learning",
+    "arxiv_id": "2502.20260",
+    "doi": "10.48550/arxiv.2502.20260",
+    "url": "https://arxiv.org/abs/2502.20260",
+    "pdf_url": "https://arxiv.org/pdf/2502.20260",
+    "category": "Benchmarks, Generators & Theory",
+    "summary": "Systematic evaluation exposing the limitations of deep tabular models and TFMs under real-world temporal distribution shift.",
+    "is_core_seed": true
+  }
+]
