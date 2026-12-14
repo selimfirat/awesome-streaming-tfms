@@ -12,6 +12,7 @@
   <a href="#open-source-repositories"><img src="https://img.shields.io/badge/repos-19-0F766E?style=flat-square&labelColor=111827" alt="Open-Source Repositories"></a>
   <a href="#weekly-updates"><img src="https://img.shields.io/badge/updated-2026--12--14-0F766E?style=flat-square&labelColor=111827" alt="Last Updated"></a>
   <a href="https://github.com/selimfirat/awesome-streaming-tfms/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/selimfirat/awesome-streaming-tfms/ci.yml?branch=main&label=checks&style=flat-square&color=0F766E&labelColor=111827" alt="Repo Integrity Checks"></a>
+  <a href="https://selimfirat.github.io/awesome-streaming-tfms/"><img src="https://img.shields.io/badge/explorer-live-0F766E?style=flat-square&labelColor=111827" alt="Interactive Explorer"></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-CC0--1.0-0F766E?style=flat-square&labelColor=111827" alt="License: CC0-1.0"></a>
 </p>
 
