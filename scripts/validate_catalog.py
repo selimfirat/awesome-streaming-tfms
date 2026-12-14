@@ -23,7 +23,7 @@ import unicodedata
 import urllib.error
 import urllib.request
 from pathlib import Path
-from typing import Any, Dict, List, Tuple
+from typing import Any, Dict, List, Optional, Tuple
 
 USER_AGENT = "Mozilla/5.0 (compatible; awesome-research-engine-ci/1.0)"
 
@@ -97,7 +97,7 @@ def _extract_benchmark_urls(readme_text: str) -> List[Tuple[str, str]]:
     return out
 
 
-def validate_offline(repo_root: Path) -> Tuple[List[str], List[str]]:
+def validate_offline(repo_root: Path, category_rules: Optional[Dict[str, Any]] = None) -> Tuple[List[str], List[str]]:
     errors: List[str] = []
     warnings: List[str] = []
 
@@ -117,7 +117,18 @@ def validate_offline(repo_root: Path) -> Tuple[List[str], List[str]]:
     bib_text = bib_path.read_text(encoding="utf-8")
     readme_text = readme_path.read_text(encoding="utf-8")
 
+    if category_rules is None:
+        sib_cfg = repo_root.parent.parent / "lists" / f"{repo_root.name}.json"
+        if sib_cfg.exists():
+            try:
+                category_rules = json.loads(sib_cfg.read_text(encoding="utf-8")).get("category_rules") or {}
+            except Exception:
+                category_rules = {}
+    category_rules = category_rules or {}
+
     seen_keys = set()
+    seen_norm_titles: Dict[str, str] = {}
+    seen_pub_dois: Dict[str, str] = {}
     req_paper_fields = ("key", "title", "authors", "year", "citations", "url", "category", "summary")
     for idx, item in enumerate(papers):
         k = item.get("key")
@@ -127,10 +138,27 @@ def validate_offline(repo_root: Path) -> Tuple[List[str], List[str]]:
         if k in seen_keys:
             errors.append(f"papers.json: duplicate key '{k}'")
         seen_keys.add(k)
+        nt = normalize_title(item.get("title", ""))
+        if nt:
+            if nt in seen_norm_titles:
+                errors.append(f"papers.json: duplicate normalized title '{item.get('title')}' ({seen_norm_titles[nt]} vs {k})")
+            else:
+                seen_norm_titles[nt] = k
+        pdoi = (item.get("doi") or "").strip().lower()
+        if pdoi and not pdoi.startswith("10.48550/arxiv."):
+            if pdoi in seen_pub_dois:
+                errors.append(f"papers.json: duplicate publisher DOI '{pdoi}' ({seen_pub_dois[pdoi]} vs {k})")
+            else:
+                seen_pub_dois[pdoi] = k
         for field in req_paper_fields:
             if field not in item or item[field] is None or item[field] == "":
                 errors.append(f"papers.json[{k}]: missing or empty '{field}'")
         _check_prose_hygiene(f"papers.json[{k}]", item.get("summary") or "", warnings)
+        cat_rule = category_rules.get(item.get("category") or "") or {}
+        blob_cat = f"{item.get('title') or ''} {item.get('summary') or ''}"
+        for ex_pat in cat_rule.get("exclude") or []:
+            if re.search(ex_pat, blob_cat, flags=re.IGNORECASE):
+                warnings.append(f"papers.json[{k}]: title/summary trips exclude rule for category '{item.get('category')}'")
         if item.get("title") and item["title"] not in readme_text:
             errors.append(f"README.md missing paper title for '{k}': {item['title']}")
 
@@ -270,9 +298,30 @@ def validate_live_links(repo_root: Path, delay: float = 0.25) -> Tuple[List[str]
         if code == 200:
             stats["repos_ok"] += 1
             try:
-                full_name = (json.loads(body).get("full_name") or "").strip()
+                repo_obj = json.loads(body)
+                full_name = (repo_obj.get("full_name") or "").strip()
                 if full_name and full_name.lower() != slug.lower():
                     warnings.append(f"GitHub repository '{slug}' redirected to canonical slug '{full_name}'")
+                # Verify linked paper implementation has basic title/arXiv/DOI/short_name overlap
+                pkey = r.get("paper_key")
+                if pkey and r.get("category") == "Paper Implementations":
+                    p_obj = next((pp for pp in papers if pp.get("key") == pkey), None)
+                    if p_obj:
+                        rblob = f"{full_name} {repo_obj.get('description') or ''}".lower()
+                        aid = (p_obj.get("arxiv_id") or "").lower()
+                        pdoi = (p_obj.get("doi") or "").lower()
+                        p_toks = {w for w in normalize_title(f"{p_obj.get('short_name') or ''} {p_obj.get('title') or ''}").split() if len(w) > 3}
+                        r_toks = set(normalize_title(rblob).split())
+                        matched = bool((aid and aid in rblob) or (pdoi and pdoi in rblob) or (p_toks & r_toks))
+                        if not matched:
+                            import base64
+                            rc_code, rc_body = http_get(f"https://api.github.com/repos/{slug}/readme", gh_headers)
+                            if rc_code == 200:
+                                rtxt = base64.b64decode(json.loads(rc_body).get("content", "")).decode("utf-8", errors="ignore")[:8000].lower()
+                                r_toks |= set(normalize_title(rtxt).split())
+                                matched = bool((aid and aid in rtxt) or (pdoi and pdoi in rtxt) or (p_toks & r_toks))
+                        if not matched:
+                            warnings.append(f"GitHub repository '{slug}' has no title/arXiv/DOI overlap with linked paper '{p_obj.get('title')}'")
             except Exception:
                 pass
         elif code in (404, 410):
