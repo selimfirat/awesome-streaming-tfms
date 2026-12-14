@@ -1,6 +1,6 @@
 # Awesome Streaming TFMs
 
-> Curated research papers, benchmarks, and open-source repositories on Tabular Foundation Models for streaming data, concept drift, and temporal shift. Maintained at https://github.com/selimfirat/awesome-streaming-tfms (18 papers, 19 open-source repositories; updated 2026-12-14).
+> Curated research papers, benchmarks, and open-source repositories on Tabular Foundation Models for streaming data, concept drift, and temporal shift. Maintained at https://github.com/selimfirat/awesome-streaming-tfms (18 papers, 20 open-source repositories; updated 2026-12-14).
 
 ## Machine-Readable Endpoints
 
@@ -40,7 +40,7 @@ Inclusion criteria:
 ## Top Open-Source Repositories
 
 - [PriorLabs/TabPFN](https://github.com/PriorLabs/TabPFN) (8628 stars, Tabular Foundation Models & Benchmarks): Prior-data fitted network for zero-shot tabular classification and regression, used as the primary backbone across streaming TFM studies.
-- [online-ml/river](https://github.com/online-ml/river) (6149 stars, Streaming ML & Concept Drift Frameworks): Python library for online machine learning, concept drift detectors (ADWIN, KSWIN, Page-Hinkley), and prequential evaluation.
+- [online-ml/river](https://github.com/online-ml/river) (6150 stars, Streaming ML & Concept Drift Frameworks): Python library for online machine learning, concept drift detectors (ADWIN, KSWIN, Page-Hinkley), and prequential evaluation.
 - [soda-inria/tabicl](https://github.com/soda-inria/tabicl) (1549 stars, Tabular Foundation Models & Benchmarks): Open tabular foundation model (TabICL / TabICLv2) for scalable in-context learning on large tables and distilled streaming pipelines.
 - [LAMDA-Tabular/TALENT](https://github.com/LAMDA-Tabular/TALENT) (873 stars, Tabular Foundation Models & Benchmarks): Tabular deep learning toolkit and benchmark covering 35+ deep models, TFMs, and temporal-shift evaluation utilities.
 - [Waikato/moa](https://github.com/Waikato/moa) (671 stars, Streaming ML & Concept Drift Frameworks): Massive Online Analysis framework in Java for evolving data stream mining, drift generators, and prequential benchmarks.
@@ -49,6 +49,10 @@ Inclusion criteria:
 - [autogluon/tabarena](https://github.com/autogluon/tabarena) (385 stars, Tabular Foundation Models & Benchmarks): Living benchmark for tabular machine learning comparing TFMs, gradient-boosted trees, and neural baselines.
 - [PriorLabs/tabpfn-extensions](https://github.com/PriorLabs/tabpfn-extensions) (349 stars, Tabular Foundation Models & Benchmarks): Community extensions for TabPFN including post-hoc ensembling, interpretability, and adaptation utilities.
 - [selimfirat/pysad](https://github.com/selimfirat/pysad) (327 stars, Streaming ML & Concept Drift Frameworks): Python framework for streaming anomaly detection with 50+ online univariate and multivariate detectors, drift handling, probability calibration, and prequential evaluation.
+
+## Related Lists
+
+- [Awesome Streaming Anomaly Detection](https://github.com/selimfirat/awesome-streaming-anomaly-detection): Curated research papers, benchmarks, and open-source repositories on streaming and online anomaly detection.
 
 ## Key Questions
 

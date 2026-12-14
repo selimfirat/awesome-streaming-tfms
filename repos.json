@@ -66,6 +66,17 @@
     "description": "Generates synthetic drifting data streams from time-dependent structural causal models for benchmarking."
   },
   {
+    "slug": "wenboxia/tabular-fm-temporal-shifts",
+    "url": "https://github.com/wenboxia/tabular-fm-temporal-shifts",
+    "stars": 2,
+    "stars_human": "2",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2512.11668",
+    "paper_name": "Bridging Streaming Continual Learning",
+    "paper_url": "https://arxiv.org/abs/2512.11668",
+    "description": "Applies in-context learning with large tabular models to streaming continual learning without gradient updates."
+  },
+  {
     "slug": "PriorLabs/TabPFN",
     "url": "https://github.com/PriorLabs/TabPFN",
     "stars": 8628,
@@ -167,8 +178,8 @@
   {
     "slug": "online-ml/river",
     "url": "https://github.com/online-ml/river",
-    "stars": 6149,
-    "stars_human": "6.1k",
+    "stars": 6150,
+    "stars_human": "6.2k",
     "category": "Streaming ML & Concept Drift Frameworks",
     "paper_key": null,
     "paper_name": "",

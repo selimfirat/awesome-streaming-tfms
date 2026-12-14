@@ -11,6 +11,7 @@
     ],
     "year": 2026,
     "citations": 19,
+    "citations_per_year": 19.0,
     "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
     "arxiv_id": "2502.16840",
     "doi": "10.1145/3770854.3780305",
@@ -19,6 +20,7 @@
     "code_url": "",
     "category": "Streaming Adaptation & Bounded Context",
     "summary": "Uses a dual-buffer FIFO context policy for in-context learning on evolving data streams.",
+    "date_added": "2026-12-14",
     "is_core_seed": true
   },
   {
@@ -33,6 +35,7 @@
     ],
     "year": 2026,
     "citations": 3,
+    "citations_per_year": 3.0,
     "venue": "arXiv",
     "arxiv_id": "2606.18677",
     "doi": "10.48550/arxiv.2606.18677",
@@ -41,6 +44,7 @@
     "code_url": "https://github.com/morcellinus/CURE-ICML-FMSD",
     "category": "Streaming Adaptation & Bounded Context",
     "summary": "Manages fixed-size context windows for TFMs operating on nonstationary data streams.",
+    "date_added": "2026-12-14",
     "is_core_seed": true
   },
   {
@@ -56,6 +60,7 @@
     ],
     "year": 2026,
     "citations": 3,
+    "citations_per_year": 3.0,
     "venue": "arXiv",
     "arxiv_id": "2606.11473",
     "doi": "10.48550/arxiv.2606.11473",
@@ -64,6 +69,7 @@
     "code_url": "",
     "category": "Streaming Adaptation & Bounded Context",
     "summary": "Selects distributionally matched context batches to align support sets with shifting streams.",
+    "date_added": "2026-12-14",
     "is_core_seed": true
   },
   {
@@ -78,6 +84,7 @@
     ],
     "year": 2026,
     "citations": 1,
+    "citations_per_year": 1.0,
     "venue": "arXiv",
     "arxiv_id": "2609.07956",
     "doi": "10.48550/arxiv.2609.07956",
@@ -86,6 +93,7 @@
     "code_url": "",
     "category": "Streaming Adaptation & Bounded Context",
     "summary": "Introduces hierarchical streaming inference to scale TFMs across continuous streams.",
+    "date_added": "2026-12-14",
     "is_core_seed": true
   },
   {
@@ -105,6 +113,7 @@
     ],
     "year": 2026,
     "citations": 0,
+    "citations_per_year": 0.0,
     "venue": "IEEE Internet of Things Journal",
     "arxiv_id": null,
     "doi": "10.1109/jiot.2026.3720795",
@@ -113,7 +122,8 @@
     "code_url": "",
     "category": "Streaming Adaptation & Bounded Context",
     "summary": "Combines a recent temporal anchor with NCA manifold retrieval under a fixed context budget on ambient-sensor streams.",
-    "is_core_seed": false
+    "date_added": "2026-12-14",
+    "is_core_seed": true
   },
   {
     "key": "arxiv:2610.05352",
@@ -130,14 +140,16 @@
     ],
     "year": 2026,
     "citations": 0,
+    "citations_per_year": 0.0,
     "venue": "arXiv",
     "arxiv_id": "2610.05352",
     "doi": "10.48550/arxiv.2610.05352",
     "url": "https://arxiv.org/abs/2610.05352",
     "pdf_url": "https://arxiv.org/pdf/2610.05352",
-    "code_url": "",
+    "code_url": "https://github.com/TechyNilesh/StreamTFM-Study",
     "category": "Streaming Adaptation & Bounded Context",
     "summary": "Evaluates TFMs under prequential streaming protocols and identifies latency and adaptation bottlenecks.",
+    "date_added": "2026-12-14",
     "is_core_seed": true
   },
   {
@@ -153,6 +165,7 @@
     ],
     "year": 2026,
     "citations": 0,
+    "citations_per_year": 0.0,
     "venue": "arXiv",
     "arxiv_id": "2611.33325",
     "doi": "10.48550/arxiv.2611.33325",
@@ -161,7 +174,8 @@
     "code_url": "",
     "category": "Streaming Adaptation & Bounded Context",
     "summary": "Reuses KV-caches between drift events and triggers class-proportional refits via prequential error and online micro-clustering.",
-    "is_core_seed": false
+    "date_added": "2026-12-14",
+    "is_core_seed": true
   },
   {
     "key": "arxiv:2411.10634",
@@ -176,6 +190,7 @@
     ],
     "year": 2024,
     "citations": 77,
+    "citations_per_year": 25.7,
     "venue": "neural information processing systems",
     "arxiv_id": "2411.10634",
     "doi": "10.52202/079017-3134",
@@ -184,6 +199,7 @@
     "code_url": "https://github.com/automl/Drift-Resilient_TabPFN",
     "category": "Concept Drift, Recurring Drift & Continual Learning",
     "summary": "Pretrains TabPFN on synthetic temporal shifts for zero-shot in-context adaptation without parameter updates.",
+    "date_added": "2026-12-14",
     "is_core_seed": true
   },
   {
@@ -198,14 +214,16 @@
     ],
     "year": 2026,
     "citations": 9,
+    "citations_per_year": 9.0,
     "venue": "CEUR Workshop Proceedings",
     "arxiv_id": "2512.11668",
     "doi": "10.48550/arxiv.2512.11668",
     "url": "https://arxiv.org/abs/2512.11668",
     "pdf_url": "https://arxiv.org/pdf/2512.11668",
-    "code_url": "",
+    "code_url": "https://github.com/wenboxia/tabular-fm-temporal-shifts",
     "category": "Concept Drift, Recurring Drift & Continual Learning",
     "summary": "Applies in-context learning with large tabular models to streaming continual learning without gradient updates.",
+    "date_added": "2026-12-14",
     "is_core_seed": true
   },
   {
@@ -222,6 +240,7 @@
     ],
     "year": 2025,
     "citations": 8,
+    "citations_per_year": 4.0,
     "venue": "International Conference on Machine Learning",
     "arxiv_id": "2505.04404",
     "doi": "10.48550/arxiv.2505.04404",
@@ -230,6 +249,7 @@
     "code_url": "https://github.com/zjiaqi725/FLAIR",
     "category": "Concept Drift, Recurring Drift & Continual Learning",
     "summary": "Applies in-context adaptation to handle concept drift in learned database components over changing workloads.",
+    "date_added": "2026-12-14",
     "is_core_seed": true
   },
   {
@@ -242,6 +262,7 @@
     ],
     "year": 2025,
     "citations": 7,
+    "citations_per_year": 3.5,
     "venue": "neural information processing systems",
     "arxiv_id": "2512.03678",
     "doi": "10.52202/085713-5050",
@@ -250,6 +271,7 @@
     "code_url": "https://github.com/LAMDA-Tabular/Tabular-Temporal-Modulation",
     "category": "Concept Drift, Recurring Drift & Continual Learning",
     "summary": "Modulates tabular representations at the feature level to track temporal shifts across sequential tables.",
+    "date_added": "2026-12-14",
     "is_core_seed": true
   },
   {
@@ -265,14 +287,16 @@
     ],
     "year": 2026,
     "citations": 1,
+    "citations_per_year": 1.0,
     "venue": "arXiv",
     "arxiv_id": "2610.36585",
     "doi": "10.48550/arxiv.2610.36585",
     "url": "https://arxiv.org/abs/2610.36585",
     "pdf_url": "https://arxiv.org/pdf/2610.36585",
-    "code_url": "",
+    "code_url": "https://github.com/wenboxia/tabular-fm-temporal-shifts",
     "category": "Concept Drift, Recurring Drift & Continual Learning",
     "summary": "Uses a mixture of in-context experts to detect recurring concept drift and reuse prior context memories.",
+    "date_added": "2026-12-14",
     "is_core_seed": true
   },
   {
@@ -285,6 +309,7 @@
     ],
     "year": 2026,
     "citations": 0,
+    "citations_per_year": 0.0,
     "venue": "arXiv",
     "arxiv_id": "2608.02845",
     "doi": "10.48550/arxiv.2608.02845",
@@ -293,6 +318,7 @@
     "code_url": "",
     "category": "Concept Drift, Recurring Drift & Continual Learning",
     "summary": "Formulates numerical optimization procedures for adapting tabular models under data drift.",
+    "date_added": "2026-12-14",
     "is_core_seed": true
   },
   {
@@ -304,6 +330,7 @@
     ],
     "year": 2026,
     "citations": 0,
+    "citations_per_year": 0.0,
     "venue": "ACM International Conference on AI in Finance (ICAIF)",
     "arxiv_id": null,
     "doi": "10.1145/3858063.3858811",
@@ -312,7 +339,8 @@
     "code_url": "",
     "category": "Distillation & Deployment Under Drift",
     "summary": "Distills TabICLv2 into CPU trees on five drifting fraud streams (96% gain retention, 107x batched speedup); target coverage beats forward-chained chronology 6:1 on BAF.",
-    "is_core_seed": false
+    "date_added": "2026-12-14",
+    "is_core_seed": true
   },
   {
     "key": "arxiv:2502.20260",
@@ -324,6 +352,7 @@
     ],
     "year": 2025,
     "citations": 18,
+    "citations_per_year": 9.0,
     "venue": "International Conference on Machine Learning",
     "arxiv_id": "2502.20260",
     "doi": "10.48550/arxiv.2502.20260",
@@ -332,6 +361,7 @@
     "code_url": "https://github.com/LAMDA-Tabular/Tabular-Temporal-Shift",
     "category": "Benchmarks, Generators & Theory",
     "summary": "Evaluates deep tabular models and TFMs under temporal shift and documents degradation relative to tree baselines.",
+    "date_added": "2026-12-14",
     "is_core_seed": true
   },
   {
@@ -346,6 +376,7 @@
     ],
     "year": 2026,
     "citations": 1,
+    "citations_per_year": 1.0,
     "venue": "arXiv",
     "arxiv_id": "2602.20329",
     "doi": "10.48550/arxiv.2602.20329",
@@ -354,6 +385,7 @@
     "code_url": "https://github.com/eduardovlb/CaDrift",
     "category": "Benchmarks, Generators & Theory",
     "summary": "Generates synthetic drifting data streams from time-dependent structural causal models for benchmarking.",
+    "date_added": "2026-12-14",
     "is_core_seed": true
   },
   {
@@ -372,6 +404,7 @@
     ],
     "year": 2026,
     "citations": 0,
+    "citations_per_year": 0.0,
     "venue": "Informatics in Medicine Unlocked",
     "arxiv_id": null,
     "doi": "10.1016/j.imu.2026.101841",
@@ -380,7 +413,8 @@
     "code_url": "",
     "category": "Benchmarks, Generators & Theory",
     "summary": "Benchmarks TabPFN, DR-TabPFN, XGBoost, and Adaptive Hoeffding Tree on 744,000 VIGITEL interviews (2006 to 2023) under population drift and feature dropout.",
-    "is_core_seed": false
+    "date_added": "2026-12-14",
+    "is_core_seed": true
   },
   {
     "key": "arxiv:2609.12136",
@@ -395,6 +429,7 @@
     ],
     "year": 2026,
     "citations": 0,
+    "citations_per_year": 0.0,
     "venue": "arXiv",
     "arxiv_id": "2609.12136",
     "doi": "10.48550/arxiv.2609.12136",
@@ -403,6 +438,7 @@
     "code_url": "",
     "category": "Benchmarks, Generators & Theory",
     "summary": "Derives identifiability and projection walls for prequential adaptation of frozen TFMs and tests proxies on eight industrial streams.",
-    "is_core_seed": false
+    "date_added": "2026-12-14",
+    "is_core_seed": true
   }
 ]

@@ -1,5 +1,5 @@
 name: Submit Paper or Repository
-description: Propose a streaming TFM paper, implementation, benchmark, or framework to add to the list.
+description: Propose a paper, implementation, benchmark, or framework to add to the list.
 title: "[Entry] "
 labels: ["submission"]
 body:
@@ -10,8 +10,8 @@ body:
       options:
         - Research paper
         - Official paper implementation
-        - Streaming ML or TFM framework
-        - Dataset or stream benchmark
+        - Open-source library or framework
+        - Dataset or benchmark
     validations:
       required: true
   - type: input
@@ -45,7 +45,7 @@ body:
         - Distillation & Deployment Under Drift
         - Benchmarks, Generators & Theory
         - Open-Source Repositories
-        - Datasets & Stream Benchmarks
+        - Datasets & Benchmarks
     validations:
       required: true
   - type: textarea

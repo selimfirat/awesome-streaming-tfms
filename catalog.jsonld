@@ -220,7 +220,8 @@
       "url": "https://arxiv.org/abs/2610.05352",
       "sameAs": "https://arxiv.org/abs/2610.05352",
       "identifier": "https://doi.org/10.48550/arxiv.2610.05352",
-      "publication": "arXiv"
+      "publication": "arXiv",
+      "codeRepository": "https://github.com/TechyNilesh/StreamTFM-Study"
     },
     {
       "@type": "ScholarlyArticle",
@@ -284,7 +285,8 @@
       "url": "https://arxiv.org/abs/2512.11668",
       "sameAs": "https://arxiv.org/abs/2512.11668",
       "identifier": "https://doi.org/10.48550/arxiv.2512.11668",
-      "publication": "CEUR Workshop Proceedings"
+      "publication": "CEUR Workshop Proceedings",
+      "codeRepository": "https://github.com/wenboxia/tabular-fm-temporal-shifts"
     },
     {
       "@type": "ScholarlyArticle",
@@ -349,7 +351,8 @@
       "url": "https://arxiv.org/abs/2610.36585",
       "sameAs": "https://arxiv.org/abs/2610.36585",
       "identifier": "https://doi.org/10.48550/arxiv.2610.36585",
-      "publication": "arXiv"
+      "publication": "arXiv",
+      "codeRepository": "https://github.com/wenboxia/tabular-fm-temporal-shifts"
     },
     {
       "@type": "ScholarlyArticle",
@@ -566,6 +569,20 @@
     {
       "@type": "SoftwareSourceCode",
       "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-7",
+      "name": "wenboxia/tabular-fm-temporal-shifts",
+      "codeRepository": "https://github.com/wenboxia/tabular-fm-temporal-shifts",
+      "url": "https://github.com/wenboxia/tabular-fm-temporal-shifts",
+      "applicationCategory": "Paper Implementations",
+      "description": "Applies in-context learning with large tabular models to streaming continual learning without gradient updates.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 2
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-8",
       "name": "PriorLabs/TabPFN",
       "codeRepository": "https://github.com/PriorLabs/TabPFN",
       "url": "https://github.com/PriorLabs/TabPFN",
@@ -579,7 +596,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-8",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-9",
       "name": "soda-inria/tabicl",
       "codeRepository": "https://github.com/soda-inria/tabicl",
       "url": "https://github.com/soda-inria/tabicl",
@@ -593,7 +610,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-9",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-10",
       "name": "LAMDA-Tabular/TALENT",
       "codeRepository": "https://github.com/LAMDA-Tabular/TALENT",
       "url": "https://github.com/LAMDA-Tabular/TALENT",
@@ -607,7 +624,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-10",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-11",
       "name": "NVIDIA/structured-data-models",
       "codeRepository": "https://github.com/NVIDIA/structured-data-models",
       "url": "https://github.com/NVIDIA/structured-data-models",
@@ -621,7 +638,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-11",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-12",
       "name": "PriorLabs/tabpfn-time-series",
       "codeRepository": "https://github.com/PriorLabs/tabpfn-time-series",
       "url": "https://github.com/PriorLabs/tabpfn-time-series",
@@ -635,7 +652,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-12",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-13",
       "name": "autogluon/tabarena",
       "codeRepository": "https://github.com/autogluon/tabarena",
       "url": "https://github.com/autogluon/tabarena",
@@ -649,7 +666,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-13",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-14",
       "name": "PriorLabs/tabpfn-extensions",
       "codeRepository": "https://github.com/PriorLabs/tabpfn-extensions",
       "url": "https://github.com/PriorLabs/tabpfn-extensions",
@@ -663,7 +680,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-14",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-15",
       "name": "layer6ai-labs/TabDPT-inference",
       "codeRepository": "https://github.com/layer6ai-labs/TabDPT-inference",
       "url": "https://github.com/layer6ai-labs/TabDPT-inference",
@@ -677,7 +694,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-15",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-16",
       "name": "yandex-research/tabred",
       "codeRepository": "https://github.com/yandex-research/tabred",
       "url": "https://github.com/yandex-research/tabred",
@@ -691,7 +708,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-16",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-17",
       "name": "online-ml/river",
       "codeRepository": "https://github.com/online-ml/river",
       "url": "https://github.com/online-ml/river",
@@ -700,12 +717,12 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 6149
+        "userInteractionCount": 6150
       }
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-17",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-18",
       "name": "Waikato/moa",
       "codeRepository": "https://github.com/Waikato/moa",
       "url": "https://github.com/Waikato/moa",
@@ -719,7 +736,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-18",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-19",
       "name": "selimfirat/pysad",
       "codeRepository": "https://github.com/selimfirat/pysad",
       "url": "https://github.com/selimfirat/pysad",
@@ -733,7 +750,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-19",
+      "@id": "https://github.com/selimfirat/awesome-streaming-tfms#repo-20",
       "name": "adaptive-machine-learning/CapyMOA",
       "codeRepository": "https://github.com/adaptive-machine-learning/CapyMOA",
       "url": "https://github.com/adaptive-machine-learning/CapyMOA",

@@ -84,6 +84,18 @@ jobs:
             gh issue create --title "$issue_title" --body-file "$body_file"
           fi
 
+      - name: Auto-close resolved integrity issue on pass
+        if: github.event_name != 'pull_request' && steps.check.outputs.exit_code == '0'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          existing="$(gh issue list --state open --limit 50 --json number,title --jq '.[] | select(.title == "Catalog integrity check failed") | .number' | head -n 1)"
+          if [[ -n "$existing" ]]; then
+            gh issue close "$existing" --comment "Resolved automatically: integrity checks passed on ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}."
+          fi
+
       - name: Enforce integrity result
         if: steps.check.outputs.exit_code != '0'
         run: exit "${{ steps.check.outputs.exit_code }}"
