@@ -7,7 +7,7 @@
       "name": "Awesome Streaming TFMs",
       "description": "Curated, weekly-updated list of papers, benchmarks, and open-source repos on Streaming Tabular Foundation Models (TabPFN, TabICL, concept drift, temporal shift).",
       "url": "https://github.com/selimfirat/awesome-streaming-tfms",
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-14",
       "license": "https://creativecommons.org/publicdomain/zero/1.0/",
       "keywords": [
         "tabular-foundation-models",
@@ -588,7 +588,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 1548
+        "userInteractionCount": 1549
       }
     },
     {

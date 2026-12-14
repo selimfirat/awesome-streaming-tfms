@@ -1,7 +1,7 @@
 # Awesome Streaming TFMs (Complete Machine-Readable Digest)
 
 Repository: https://github.com/selimfirat/awesome-streaming-tfms
-Last Updated: 2026-12-13
+Last Updated: 2026-12-14
 Counts: 18 papers, 19 open-source repositories
 Topics: tabular-foundation-models, tabpfn, streaming-machine-learning, concept-drift, online-learning, in-context-learning, tabular-data, temporal-shift, continual-learning, data-streams, awesome-list, machine-learning, research-papers, llms-txt, benchmarks
 
@@ -131,7 +131,7 @@ Curated research papers, benchmarks, and open-source repositories on Tabular Fou
 
 - PriorLabs/TabPFN (PriorLabs/TabPFN) | Stars: 8628 | Category: Tabular Foundation Models & Benchmarks | URL: https://github.com/PriorLabs/TabPFN | Prior-data fitted network for zero-shot tabular classification and regression, used as the primary backbone across streaming TFM studies.
 - online-ml/river (online-ml/river) | Stars: 6149 | Category: Streaming ML & Concept Drift Frameworks | URL: https://github.com/online-ml/river | Python library for online machine learning, concept drift detectors (ADWIN, KSWIN, Page-Hinkley), and prequential evaluation.
-- soda-inria/tabicl (soda-inria/tabicl) | Stars: 1548 | Category: Tabular Foundation Models & Benchmarks | URL: https://github.com/soda-inria/tabicl | Open tabular foundation model (TabICL / TabICLv2) for scalable in-context learning on large tables and distilled streaming pipelines.
+- soda-inria/tabicl (soda-inria/tabicl) | Stars: 1549 | Category: Tabular Foundation Models & Benchmarks | URL: https://github.com/soda-inria/tabicl | Open tabular foundation model (TabICL / TabICLv2) for scalable in-context learning on large tables and distilled streaming pipelines.
 - LAMDA-Tabular/TALENT (LAMDA-Tabular/TALENT) | Stars: 873 | Category: Tabular Foundation Models & Benchmarks | URL: https://github.com/LAMDA-Tabular/TALENT | Tabular deep learning toolkit and benchmark covering 35+ deep models, TFMs, and temporal-shift evaluation utilities.
 - Waikato/moa (Waikato/moa) | Stars: 671 | Category: Streaming ML & Concept Drift Frameworks | URL: https://github.com/Waikato/moa | Massive Online Analysis framework in Java for evolving data stream mining, drift generators, and prequential benchmarks.
 - NVIDIA/structured-data-models (NVIDIA/structured-data-models) | Stars: 567 | Category: Tabular Foundation Models & Benchmarks | URL: https://github.com/NVIDIA/structured-data-models | NVIDIA's collection of foundation models and tools for structured and tabular data.
