@@ -9,6 +9,7 @@
 - [Repositories JSON (repos.json)](https://raw.githubusercontent.com/selimfirat/awesome-streaming-tfms/main/repos.json): Structured JSON array of official implementations and ecosystem frameworks with GitHub star counts.
 - [Schema.org Linked Data (catalog.jsonld)](https://raw.githubusercontent.com/selimfirat/awesome-streaming-tfms/main/catalog.jsonld): JSON-LD graph with Dataset, ScholarlyArticle, SoftwareSourceCode, and FAQPage entities.
 - [BibTeX Bibliography (papers.bib)](https://raw.githubusercontent.com/selimfirat/awesome-streaming-tfms/main/papers.bib): Ready-to-cite BibTeX entries for all curated papers.
+- [Atom Feed (feed.xml)](https://raw.githubusercontent.com/selimfirat/awesome-streaming-tfms/main/feed.xml): RFC 4287 Atom feed of newly added papers.
 - [Human-Readable Catalog (README.md)](https://github.com/selimfirat/awesome-streaming-tfms): Categorized tables with badges and navigation.
 
 ## Taxonomy & Scope
@@ -48,7 +49,7 @@ Inclusion criteria:
 - [PriorLabs/tabpfn-time-series](https://github.com/PriorLabs/tabpfn-time-series) (484 stars, Tabular Foundation Models & Benchmarks): Zero-shot time-series forecasting built on TabPFN via tabular feature representations.
 - [autogluon/tabarena](https://github.com/autogluon/tabarena) (385 stars, Tabular Foundation Models & Benchmarks): Living benchmark for tabular machine learning comparing TFMs, gradient-boosted trees, and neural baselines.
 - [PriorLabs/tabpfn-extensions](https://github.com/PriorLabs/tabpfn-extensions) (349 stars, Tabular Foundation Models & Benchmarks): Community extensions for TabPFN including post-hoc ensembling, interpretability, and adaptation utilities.
-- [selimfirat/pysad](https://github.com/selimfirat/pysad) (327 stars, Streaming ML & Concept Drift Frameworks): Python framework for streaming anomaly detection with 50+ online univariate and multivariate detectors, drift handling, probability calibration, and prequential evaluation.
+- [selimfirat/pysad](https://github.com/selimfirat/pysad) (328 stars, Streaming ML & Concept Drift Frameworks): Python framework for streaming anomaly detection with 50+ online univariate and multivariate detectors, drift handling, probability calibration, and prequential evaluation.
 
 ## Related Lists
 

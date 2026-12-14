@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Awesome Streaming TFMs</title>
+  <subtitle>Curated research papers, benchmarks, and open-source repositories on Tabular Foundation Models for streaming data, concept drift, and temporal shift.</subtitle>
+  <link href="https://raw.githubusercontent.com/selimfirat/awesome-streaming-tfms/main/feed.xml" rel="self" type="application/atom+xml"/>
+  <link href="https://github.com/selimfirat/awesome-streaming-tfms" rel="alternate" type="text/html"/>
+  <id>https://github.com/selimfirat/awesome-streaming-tfms/feed.xml</id>
+  <updated>2026-12-14T05:53:14Z</updated>
+  <entry>
+    <title>In-context Learning of Evolving Data Streams with Tabular Foundational Models</title>
+    <link href="https://doi.org/10.1145/3770854.3780305" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-streaming-tfms#arxiv:2502.16840</id>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <category term="Streaming Adaptation &amp; Bounded Context"/>
+    <summary>Uses a dual-buffer FIFO context policy for in-context learning on evolving data streams. Venue: ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) (2026) | Citations: 19</summary>
+    <author><name>Afonso Lourenço, João Manuel Portela da Gama, Eric Poe Xing, Goreti Marreiros</name></author>
+  </entry>
+  <entry>
+    <title>Bridging Streaming Continual Learning via In-Context Large Tabular Models</title>
+    <link href="https://arxiv.org/abs/2512.11668" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-streaming-tfms#arxiv:2512.11668</id>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <category term="Concept Drift, Recurring Drift &amp; Continual Learning"/>
+    <summary>Applies in-context learning with large tabular models to streaming continual learning without gradient updates. Venue: CEUR Workshop Proceedings (2026) | Citations: 9 | Code: https://github.com/wenboxia/tabular-fm-temporal-shifts</summary>
+    <author><name>Afonso Lourenço, João Manuel Portela da Gama, Eric Poe Xing, Goreti Marreiros</name></author>
+  </entry>
+  <entry>
+    <title>CRUMB: Efficient Prior Fitted Network Inference via Distributionally Matched Context Batching</title>
+    <link href="https://arxiv.org/abs/2606.11473" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-streaming-tfms#arxiv:2606.11473</id>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <category term="Streaming Adaptation &amp; Bounded Context"/>
+    <summary>Selects distributionally matched context batches to align support sets with shifting streams. Venue: arXiv (2026) | Citations: 3</summary>
+    <author><name>Jamie Heredge, Mattia J. Villani, Pranav Deshpande, Akshay Seshadri, Niraj Kumar</name></author>
+  </entry>
+  <entry>
+    <title>Bounded Context Management for Tabular Foundation Models on Stream Learning</title>
+    <link href="https://arxiv.org/abs/2606.18677" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-streaming-tfms#arxiv:2606.18677</id>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <category term="Streaming Adaptation &amp; Bounded Context"/>
+    <summary>Manages fixed-size context windows for TFMs operating on nonstationary data streams. Venue: arXiv (2026) | Citations: 3 | Code: https://github.com/morcellinus/CURE-ICML-FMSD</summary>
+    <author><name>Lee, Jinmo, Doyun Choi, Choi, Moongi, Jaemin Yoo</name></author>
+  </entry>
+  <entry>
+    <title>Streaming Hierarchical Inference with Tabular Foundation Models</title>
+    <link href="https://arxiv.org/abs/2609.07956" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-streaming-tfms#arxiv:2609.07956</id>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <category term="Streaming Adaptation &amp; Bounded Context"/>
+    <summary>Introduces hierarchical streaming inference to scale TFMs across continuous streams. Venue: arXiv (2026) | Citations: 1</summary>
+    <author><name>Vítor Crista, Afonso Lourenço, Diogo Martinho, Goreti Marreiros</name></author>
+  </entry>
+  <entry>
+    <title>Recall or Relearn? A Mixture of In-Context Experts for Recurring Concept Drift</title>
+    <link href="https://arxiv.org/abs/2610.36585" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-streaming-tfms#arxiv:2610.36585</id>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <category term="Concept Drift, Recurring Drift &amp; Continual Learning"/>
+    <summary>Uses a mixture of in-context experts to detect recurring concept drift and reuse prior context memories. Venue: arXiv (2026) | Citations: 1 | Code: https://github.com/wenboxia/tabular-fm-temporal-shifts</summary>
+    <author><name>Zhangkai Wu, Xu Zhang, Zhihong Cui, Yiqi Wang, Yi Zhang</name></author>
+  </entry>
+  <entry>
+    <title>CaDrift: A Time-dependent Causal Generator of Drifting Data Streams</title>
+    <link href="https://arxiv.org/abs/2602.20329" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-streaming-tfms#arxiv:2602.20329</id>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <category term="Benchmarks, Generators &amp; Theory"/>
+    <summary>Generates synthetic drifting data streams from time-dependent structural causal models for benchmarking. Venue: arXiv (2026) | Citations: 1 | Code: https://github.com/eduardovlb/CaDrift</summary>
+    <author><name>Eduardo Victor Lima Barboza, Jean Paul Barddal, Robert Sabourin, Rafael M. O. Cruz</name></author>
+  </entry>
+  <entry>
+    <title>The Anatomy and Boundary of Adaptation under Temporal Tabular Shift</title>
+    <link href="https://arxiv.org/abs/2609.12136" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-streaming-tfms#arxiv:2609.12136</id>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <category term="Benchmarks, Generators &amp; Theory"/>
+    <summary>Derives identifiability and projection walls for prequential adaptation of frozen TFMs and tests proxies on eight industrial streams. Venue: arXiv (2026) | Citations: 0</summary>
+    <author><name>Tianyu Wang, Xi Vincent Wang, Lihui Wang, Mian Li, Zhihao Liu</name></author>
+  </entry>
+  <entry>
+    <title>Sparse Adaptation for In-Context Learning on Data Streams</title>
+    <link href="https://arxiv.org/abs/2611.33325" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-streaming-tfms#arxiv:2611.33325</id>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <category term="Streaming Adaptation &amp; Bounded Context"/>
+    <summary>Reuses KV-caches between drift events and triggers class-proportional refits via prequential error and online micro-clustering. Venue: arXiv (2026) | Citations: 0</summary>
+    <author><name>J. Neves, Afonso Lourenço, Lizy K. John, Eric Poe Xing, João Gama</name></author>
+  </entry>
+  <entry>
+    <title>Rethinking Tabular Foundation Models On Data Streams</title>
+    <link href="https://arxiv.org/abs/2610.05352" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-streaming-tfms#arxiv:2610.05352</id>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <category term="Streaming Adaptation &amp; Bounded Context"/>
+    <summary>Evaluates TFMs under prequential streaming protocols and identifies latency and adaptation bottlenecks. Venue: arXiv (2026) | Citations: 0 | Code: https://github.com/TechyNilesh/StreamTFM-Study</summary>
+    <author><name>Nilesh Verma, Daniel Nowak Assis, Afonso Lourenço, Albert Bifet, Bernhard Pfahringer et al.</name></author>
+  </entry>
+  <entry>
+    <title>NOMADD: Numerical Optimization of Models Adapting to Data Drift</title>
+    <link href="https://arxiv.org/abs/2608.02845" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-streaming-tfms#arxiv:2608.02845</id>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <category term="Concept Drift, Recurring Drift &amp; Continual Learning"/>
+    <summary>Formulates numerical optimization procedures for adapting tabular models under data drift. Venue: arXiv (2026) | Citations: 0</summary>
+    <author><name>Swapn Shah, Keith Burghardt</name></author>
+  </entry>
+  <entry>
+    <title>Manifold-Aligned In-Context Learning: Hybrid Retrieval-Augmented Tabular Foundation Models for Ambient Intelligence</title>
+    <link href="https://doi.org/10.1109/jiot.2026.3720795" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-streaming-tfms#doi:10.1109/jiot.2026.3720795</id>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <category term="Streaming Adaptation &amp; Bounded Context"/>
+    <summary>Combines a recent temporal anchor with NCA manifold retrieval under a fixed context budget on ambient-sensor streams. Venue: IEEE Internet of Things Journal (2026) | Citations: 0</summary>
+    <author><name>Baobing Zhang, Sehrish Rafique, Mohamad Reza Shahabian Alashti, Shadiya Alingal Meethal, Vignesh Velmurugan et al.</name></author>
+  </entry>
+  <entry>
+    <title>Evaluating temporal robustness of tabular foundation models under real-world population drift in longitudinal health surveillance</title>
+    <link href="https://doi.org/10.1016/j.imu.2026.101841" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-streaming-tfms#doi:10.1016/j.imu.2026.101841</id>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <category term="Benchmarks, Generators &amp; Theory"/>
+    <summary>Benchmarks TabPFN, DR-TabPFN, XGBoost, and Adaptive Hoeffding Tree on 744,000 VIGITEL interviews (2006 to 2023) under population drift and feature dropout. Venue: Informatics in Medicine Unlocked (2026) | Citations: 0</summary>
+    <author><name>Guilherme Dal Bianco, João Marcos Campos, Regina Bernal, Crizian Saar Gomes, Déborah Carvalho Malta et al.</name></author>
+  </entry>
+  <entry>
+    <title>Coverage Beats Chronology: Distilling Tabular Foundation Models for Drifting, Rare-Event Financial Risk</title>
+    <link href="https://doi.org/10.1145/3858063.3858811" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-streaming-tfms#doi:10.1145/3858063.3858811</id>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <category term="Distillation &amp; Deployment Under Drift"/>
+    <summary>Distills TabICLv2 into CPU trees on five drifting fraud streams (96% gain retention, 107x batched speedup); target coverage beats forward-chained chronology 6:1 on BAF. Venue: ACM International Conference on AI in Finance (ICAIF) (2026) | Citations: 0</summary>
+    <author><name>Tian Qin</name></author>
+  </entry>
+  <entry>
+    <title>Understanding the Limits of Deep Tabular Methods with Temporal Shift</title>
+    <link href="https://arxiv.org/abs/2502.20260" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-streaming-tfms#arxiv:2502.20260</id>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <category term="Benchmarks, Generators &amp; Theory"/>
+    <summary>Evaluates deep tabular models and TFMs under temporal shift and documents degradation relative to tree baselines. Venue: International Conference on Machine Learning (2025) | Citations: 18 | Code: https://github.com/LAMDA-Tabular/Tabular-Temporal-Shift</summary>
+    <author><name>Hao-Run Cai, Han-Jia Ye</name></author>
+  </entry>
+  <entry>
+    <title>In-Context Adaptation to Concept Drift for Learned Database Operations</title>
+    <link href="https://arxiv.org/abs/2505.04404" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-streaming-tfms#arxiv:2505.04404</id>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <category term="Concept Drift, Recurring Drift &amp; Continual Learning"/>
+    <summary>Applies in-context adaptation to handle concept drift in learned database components over changing workloads. Venue: International Conference on Machine Learning (2025) | Citations: 8 | Code: https://github.com/zjiaqi725/FLAIR</summary>
+    <author><name>Jiaqi Zhu, Shaofeng Cai, Yanyan Shen, Gang Chen, Fang Yi Deng et al.</name></author>
+  </entry>
+  <entry>
+    <title>Feature-aware Modulation for Learning from Temporal Tabular Data</title>
+    <link href="https://doi.org/10.52202/085713-5050" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-streaming-tfms#arxiv:2512.03678</id>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <category term="Concept Drift, Recurring Drift &amp; Continual Learning"/>
+    <summary>Modulates tabular representations at the feature level to track temporal shifts across sequential tables. Venue: neural information processing systems (2025) | Citations: 7 | Code: https://github.com/LAMDA-Tabular/Tabular-Temporal-Modulation</summary>
+    <author><name>Hao-Run Cai, Han-Jia Ye</name></author>
+  </entry>
+  <entry>
+    <title>Drift-Resilient TabPFN: In-Context Learning Temporal Distribution Shifts on Tabular Data</title>
+    <link href="https://doi.org/10.52202/079017-3134" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-streaming-tfms#arxiv:2411.10634</id>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <category term="Concept Drift, Recurring Drift &amp; Continual Learning"/>
+    <summary>Pretrains TabPFN on synthetic temporal shifts for zero-shot in-context adaptation without parameter updates. Venue: neural information processing systems (2024) | Citations: 77 | Code: https://github.com/automl/Drift-Resilient_TabPFN</summary>
+    <author><name>Kai Helli, David Schnurr, Noah Hollmann, Samuel Müller, Frank Hutter</name></author>
+  </entry>
+</feed>

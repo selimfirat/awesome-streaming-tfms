@@ -113,7 +113,7 @@ Official paper implementations and core open-source libraries ordered by GitHub 
 | :--- | :--- | :---: |
 | [**online-ml/river**](https://github.com/online-ml/river) | Python library for online machine learning, concept drift detectors (ADWIN, KSWIN, Page-Hinkley), and prequential evaluation. | <a><img src="https://img.shields.io/badge/%E2%98%85-6.2k-0F766E?style=flat-square&labelColor=111827" alt="★ 6.2k"></a> |
 | [**Waikato/moa**](https://github.com/Waikato/moa) | Massive Online Analysis framework in Java for evolving data stream mining, drift generators, and prequential benchmarks. | <a><img src="https://img.shields.io/badge/%E2%98%85-671-0F766E?style=flat-square&labelColor=111827" alt="★ 671"></a> |
-| [**selimfirat/pysad**](https://github.com/selimfirat/pysad) | Python framework for streaming anomaly detection with 50+ online univariate and multivariate detectors, drift handling, probability calibration, and prequential evaluation. | <a><img src="https://img.shields.io/badge/%E2%98%85-327-0F766E?style=flat-square&labelColor=111827" alt="★ 327"></a> |
+| [**selimfirat/pysad**](https://github.com/selimfirat/pysad) | Python framework for streaming anomaly detection with 50+ online univariate and multivariate detectors, drift handling, probability calibration, and prequential evaluation. | <a><img src="https://img.shields.io/badge/%E2%98%85-328-0F766E?style=flat-square&labelColor=111827" alt="★ 328"></a> |
 | [**adaptive-machine-learning/CapyMOA**](https://github.com/adaptive-machine-learning/CapyMOA) | Python streaming ML library wrapping MOA and PyTorch models for prequential evaluation, drift handling, and continual stream learning. | <a><img src="https://img.shields.io/badge/%E2%98%85-154-0F766E?style=flat-square&labelColor=111827" alt="★ 154"></a> |
 
 ## Datasets & Benchmarks
@@ -159,6 +159,7 @@ Use llms.txt for an agent index, llms-full.txt for a single-file badge-free Mark
 - [`papers.json`](./papers.json): Machine-readable metadata for all papers (title, authors, year, OpenAlex citation count, venue, arXiv ID, DOI, code URL, category, and summary).
 - [`repos.json`](./repos.json): Machine-readable metadata for all open-source repositories (slug, URL, GitHub star count, category, and description).
 - [`papers.bib`](./papers.bib): BibTeX entries ready for LaTeX, Zotero, or JabRef.
+- [`feed.xml`](./feed.xml): Atom 1.0 feed of newly added papers for RSS readers and Zotero.
 
 ## Updates
 

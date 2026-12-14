@@ -215,6 +215,8 @@ def validate_live_links(repo_root: Path, delay: float = 0.25) -> Tuple[List[str]
         "repos_ok": 0,
         "benchmarks_checked": 0,
         "benchmarks_ok": 0,
+        "dois_checked": 0,
+        "dois_ok": 0,
     }
 
     papers: List[Dict[str, Any]] = json.loads((repo_root / "papers.json").read_text(encoding="utf-8"))
@@ -258,9 +260,15 @@ def validate_live_links(repo_root: Path, delay: float = 0.25) -> Tuple[List[str]
         if not slug:
             continue
         stats["repos_checked"] += 1
-        code, _ = http_get(f"https://api.github.com/repos/{slug}", gh_headers)
+        code, body = http_get(f"https://api.github.com/repos/{slug}", gh_headers)
         if code == 200:
             stats["repos_ok"] += 1
+            try:
+                full_name = (json.loads(body).get("full_name") or "").strip()
+                if full_name and full_name.lower() != slug.lower():
+                    warnings.append(f"GitHub repository '{slug}' redirected to canonical slug '{full_name}'")
+            except Exception:
+                pass
         elif code in (404, 410):
             errors.append(f"GitHub repository not found (HTTP {code}): {slug}")
         else:
@@ -277,6 +285,30 @@ def validate_live_links(repo_root: Path, delay: float = 0.25) -> Tuple[List[str]
         else:
             warnings.append(f"Benchmark '{b_name}' transient response HTTP {code}: {b_url}")
         time.sleep(delay)
+
+
+    for p in papers:
+        raw_doi = (p.get("doi") or "").strip()
+        if not raw_doi or raw_doi.lower().startswith("10.48550/arxiv."):
+            continue
+        stats["dois_checked"] += 1
+        code, body = http_get(f"https://doi.org/api/handles/{raw_doi}", base_headers)
+        if code == 200:
+            try:
+                rc = json.loads(body).get("responseCode")
+                if rc == 1:
+                    stats["dois_ok"] += 1
+                elif rc == 100:
+                    errors.append(f"DOI not found in Handle registry: {raw_doi}")
+                else:
+                    warnings.append(f"DOI {raw_doi} returned Handle responseCode={rc}")
+            except Exception:
+                stats["dois_ok"] += 1
+        elif code in (404, 410):
+            errors.append(f"DOI not found (HTTP {code}): {raw_doi}")
+        else:
+            warnings.append(f"DOI Handle API transient response HTTP {code} for {raw_doi}")
+        time.sleep(delay * 0.5)
 
     return errors, warnings, stats
 
@@ -308,6 +340,8 @@ def main() -> int:
         summary_lines.append(f"- **GitHub repo checks:** {live_stats.get('repos_ok', 0)}/{live_stats.get('repos_checked', 0)} reachable")
         if live_stats.get("benchmarks_checked", 0):
             summary_lines.append(f"- **Benchmark URL checks:** {live_stats.get('benchmarks_ok', 0)}/{live_stats.get('benchmarks_checked', 0)} reachable")
+        if live_stats.get("dois_checked", 0):
+            summary_lines.append(f"- **DOI resolution checks:** {live_stats.get('dois_ok', 0)}/{live_stats.get('dois_checked', 0)} resolved")
 
     if errors:
         summary_lines.extend(["", "### Errors", ""])
