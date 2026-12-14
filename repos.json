@@ -86,7 +86,7 @@
   {
     "slug": "PriorLabs/TabPFN",
     "url": "https://github.com/PriorLabs/TabPFN",
-    "stars": 8628,
+    "stars": 8629,
     "stars_human": "8.6k",
     "category": "Tabular Foundation Models & Benchmarks",
     "paper_key": null,
@@ -122,8 +122,8 @@
   {
     "slug": "NVIDIA/structured-data-models",
     "url": "https://github.com/NVIDIA/structured-data-models",
-    "stars": 567,
-    "stars_human": "567",
+    "stars": 569,
+    "stars_human": "569",
     "category": "Tabular Foundation Models & Benchmarks",
     "paper_key": null,
     "paper_name": "",

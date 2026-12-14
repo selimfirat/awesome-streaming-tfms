@@ -40,12 +40,12 @@ Inclusion criteria:
 
 ## Top Open-Source Repositories
 
-- [PriorLabs/TabPFN](https://github.com/PriorLabs/TabPFN) (8628 stars, Tabular Foundation Models & Benchmarks): Prior-data fitted network for zero-shot tabular classification and regression, used as the primary backbone across streaming TFM studies.
+- [PriorLabs/TabPFN](https://github.com/PriorLabs/TabPFN) (8629 stars, Tabular Foundation Models & Benchmarks): Prior-data fitted network for zero-shot tabular classification and regression, used as the primary backbone across streaming TFM studies.
 - [online-ml/river](https://github.com/online-ml/river) (6150 stars, Streaming ML & Concept Drift Frameworks): Python library for online machine learning, concept drift detectors (ADWIN, KSWIN, Page-Hinkley), and prequential evaluation.
 - [soda-inria/tabicl](https://github.com/soda-inria/tabicl) (1549 stars, Tabular Foundation Models & Benchmarks): Open tabular foundation model (TabICL / TabICLv2) for scalable in-context learning on large tables and distilled streaming pipelines.
 - [LAMDA-Tabular/TALENT](https://github.com/LAMDA-Tabular/TALENT) (873 stars, Tabular Foundation Models & Benchmarks): Tabular deep learning toolkit and benchmark covering 35+ deep models, TFMs, and temporal-shift evaluation utilities.
 - [Waikato/moa](https://github.com/Waikato/moa) (671 stars, Streaming ML & Concept Drift Frameworks): Massive Online Analysis framework in Java for evolving data stream mining, drift generators, and prequential benchmarks.
-- [NVIDIA/structured-data-models](https://github.com/NVIDIA/structured-data-models) (567 stars, Tabular Foundation Models & Benchmarks): NVIDIA's collection of foundation models and tools for structured and tabular data.
+- [NVIDIA/structured-data-models](https://github.com/NVIDIA/structured-data-models) (569 stars, Tabular Foundation Models & Benchmarks): NVIDIA's collection of foundation models and tools for structured and tabular data.
 - [PriorLabs/tabpfn-time-series](https://github.com/PriorLabs/tabpfn-time-series) (484 stars, Tabular Foundation Models & Benchmarks): Zero-shot time-series forecasting built on TabPFN via tabular feature representations.
 - [autogluon/tabarena](https://github.com/autogluon/tabarena) (385 stars, Tabular Foundation Models & Benchmarks): Living benchmark for tabular machine learning comparing TFMs, gradient-boosted trees, and neural baselines.
 - [PriorLabs/tabpfn-extensions](https://github.com/PriorLabs/tabpfn-extensions) (349 stars, Tabular Foundation Models & Benchmarks): Community extensions for TabPFN including post-hoc ensembling, interpretability, and adaptation utilities.
