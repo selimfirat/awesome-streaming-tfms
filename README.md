@@ -31,6 +31,7 @@ Weekly-updated list of papers, benchmarks, and repositories on **Tabular Foundat
 - [Datasets & Stream Benchmarks](#datasets--stream-benchmarks) (5)
 - [Scope and Inclusion Criteria](#scope-and-inclusion-criteria)
 - [FAQ](#faq)
+- [Related Lists](#related-lists)
 - [Data Files & AI Agents](#data-files--ai-agents)
 - [Weekly Updates](#weekly-updates)
 - [Contributing](#contributing)
@@ -145,6 +146,10 @@ Current methods update the in-context support set via sliding or drift-triggered
 
 **Where can scripts and AI agents read the structured catalog?**  
 Use llms.txt for an agent index, llms-full.txt for a single-file badge-free Markdown digest, catalog.jsonld for Schema.org linked data, papers.json and repos.json for JSON arrays, or papers.bib for BibTeX.
+
+## Related Lists
+
+- [**Awesome Streaming Anomaly Detection**](https://github.com/selimfirat/awesome-streaming-anomaly-detection): Curated papers, benchmarks, and open-source frameworks for online and streaming anomaly detection under concept drift.
 
 ## Data Files & AI Agents
 
