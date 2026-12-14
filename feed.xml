@@ -5,7 +5,7 @@
   <link href="https://raw.githubusercontent.com/selimfirat/awesome-streaming-tfms/main/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://github.com/selimfirat/awesome-streaming-tfms" rel="alternate" type="text/html"/>
   <id>https://github.com/selimfirat/awesome-streaming-tfms/feed.xml</id>
-  <updated>2026-12-14T05:53:14Z</updated>
+  <updated>2026-12-14T06:33:55Z</updated>
   <entry>
     <title>In-context Learning of Evolving Data Streams with Tabular Foundational Models</title>
     <link href="https://doi.org/10.1145/3770854.3780305" rel="alternate"/>
@@ -156,7 +156,7 @@
     <id>https://github.com/selimfirat/awesome-streaming-tfms#arxiv:2512.03678</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Concept Drift, Recurring Drift &amp; Continual Learning"/>
-    <summary>Modulates tabular representations at the feature level to track temporal shifts across sequential tables. Venue: neural information processing systems (2025) | Citations: 7 | Code: https://github.com/LAMDA-Tabular/Tabular-Temporal-Modulation</summary>
+    <summary>Modulates tabular representations at the feature level to track temporal shifts across sequential tables. Venue: Advances in Neural Information Processing Systems (2025) | Citations: 7 | Code: https://github.com/LAMDA-Tabular/Tabular-Temporal-Modulation</summary>
     <author><name>Hao-Run Cai, Han-Jia Ye</name></author>
   </entry>
   <entry>
@@ -165,7 +165,7 @@
     <id>https://github.com/selimfirat/awesome-streaming-tfms#arxiv:2411.10634</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Concept Drift, Recurring Drift &amp; Continual Learning"/>
-    <summary>Pretrains TabPFN on synthetic temporal shifts for zero-shot in-context adaptation without parameter updates. Venue: neural information processing systems (2024) | Citations: 77 | Code: https://github.com/automl/Drift-Resilient_TabPFN</summary>
+    <summary>Pretrains TabPFN on synthetic temporal shifts for zero-shot in-context adaptation without parameter updates. Venue: Advances in Neural Information Processing Systems (2024) | Citations: 77 | Code: https://github.com/automl/Drift-Resilient_TabPFN</summary>
     <author><name>Kai Helli, David Schnurr, Noah Hollmann, Samuel Müller, Frank Hutter</name></author>
   </entry>
 </feed>

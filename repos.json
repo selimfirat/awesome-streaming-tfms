@@ -7,8 +7,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:2411.10634",
     "paper_name": "Drift-Resilient TabPFN",
-    "paper_url": "https://arxiv.org/abs/2411.10634",
-    "description": "Pretrains TabPFN on synthetic temporal shifts for zero-shot in-context adaptation without parameter updates."
+    "paper_url": "https://doi.org/10.52202/079017-3134",
+    "description": "Pretrains TabPFN on synthetic temporal shifts for zero-shot in-context adaptation without parameter updates.",
+    "star_delta": 0
   },
   {
     "slug": "LAMDA-Tabular/Tabular-Temporal-Modulation",
@@ -18,8 +19,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:2512.03678",
     "paper_name": "Feature-aware Modulation",
-    "paper_url": "https://arxiv.org/abs/2512.03678",
-    "description": "Modulates tabular representations at the feature level to track temporal shifts across sequential tables."
+    "paper_url": "https://doi.org/10.52202/085713-5050",
+    "description": "Modulates tabular representations at the feature level to track temporal shifts across sequential tables.",
+    "star_delta": 0
   },
   {
     "slug": "LAMDA-Tabular/Tabular-Temporal-Shift",
@@ -30,7 +32,8 @@
     "paper_key": "arxiv:2502.20260",
     "paper_name": "Limits of Deep Tabular Methods with Temporal Shift",
     "paper_url": "https://arxiv.org/abs/2502.20260",
-    "description": "Evaluates deep tabular models and TFMs under temporal shift and documents degradation relative to tree baselines."
+    "description": "Evaluates deep tabular models and TFMs under temporal shift and documents degradation relative to tree baselines.",
+    "star_delta": 0
   },
   {
     "slug": "morcellinus/CURE-ICML-FMSD",
@@ -41,7 +44,8 @@
     "paper_key": "arxiv:2606.18677",
     "paper_name": "CURE",
     "paper_url": "https://arxiv.org/abs/2606.18677",
-    "description": "Manages fixed-size context windows for TFMs operating on nonstationary data streams."
+    "description": "Manages fixed-size context windows for TFMs operating on nonstationary data streams.",
+    "star_delta": 0
   },
   {
     "slug": "zjiaqi725/FLAIR",
@@ -52,7 +56,8 @@
     "paper_key": "arxiv:2505.04404",
     "paper_name": "FLAIR",
     "paper_url": "https://arxiv.org/abs/2505.04404",
-    "description": "Applies in-context adaptation to handle concept drift in learned database components over changing workloads."
+    "description": "Applies in-context adaptation to handle concept drift in learned database components over changing workloads.",
+    "star_delta": 0
   },
   {
     "slug": "eduardovlb/CaDrift",
@@ -63,7 +68,8 @@
     "paper_key": "arxiv:2602.20329",
     "paper_name": "CaDrift",
     "paper_url": "https://arxiv.org/abs/2602.20329",
-    "description": "Generates synthetic drifting data streams from time-dependent structural causal models for benchmarking."
+    "description": "Generates synthetic drifting data streams from time-dependent structural causal models for benchmarking.",
+    "star_delta": 0
   },
   {
     "slug": "wenboxia/tabular-fm-temporal-shifts",
@@ -74,7 +80,8 @@
     "paper_key": "arxiv:2512.11668",
     "paper_name": "Bridging Streaming Continual Learning",
     "paper_url": "https://arxiv.org/abs/2512.11668",
-    "description": "Applies in-context learning with large tabular models to streaming continual learning without gradient updates."
+    "description": "Applies in-context learning with large tabular models to streaming continual learning without gradient updates.",
+    "star_delta": 0
   },
   {
     "slug": "PriorLabs/TabPFN",
@@ -85,7 +92,8 @@
     "paper_key": null,
     "paper_name": "",
     "paper_url": "",
-    "description": "Prior-data fitted network for zero-shot tabular classification and regression, used as the primary backbone across streaming TFM studies."
+    "description": "Prior-data fitted network for zero-shot tabular classification and regression, used as the primary backbone across streaming TFM studies.",
+    "star_delta": 0
   },
   {
     "slug": "soda-inria/tabicl",
@@ -96,7 +104,8 @@
     "paper_key": null,
     "paper_name": "",
     "paper_url": "",
-    "description": "Open tabular foundation model (TabICL / TabICLv2) for scalable in-context learning on large tables and distilled streaming pipelines."
+    "description": "Open tabular foundation model (TabICL / TabICLv2) for scalable in-context learning on large tables and distilled streaming pipelines.",
+    "star_delta": 0
   },
   {
     "slug": "LAMDA-Tabular/TALENT",
@@ -107,7 +116,8 @@
     "paper_key": null,
     "paper_name": "",
     "paper_url": "",
-    "description": "Tabular deep learning toolkit and benchmark covering 35+ deep models, TFMs, and temporal-shift evaluation utilities."
+    "description": "Tabular deep learning toolkit and benchmark covering 35+ deep models, TFMs, and temporal-shift evaluation utilities.",
+    "star_delta": 0
   },
   {
     "slug": "NVIDIA/structured-data-models",
@@ -118,7 +128,8 @@
     "paper_key": null,
     "paper_name": "",
     "paper_url": "",
-    "description": "NVIDIA's collection of foundation models and tools for structured and tabular data."
+    "description": "NVIDIA's collection of foundation models and tools for structured and tabular data.",
+    "star_delta": 0
   },
   {
     "slug": "PriorLabs/tabpfn-time-series",
@@ -129,7 +140,8 @@
     "paper_key": null,
     "paper_name": "",
     "paper_url": "",
-    "description": "Zero-shot time-series forecasting built on TabPFN via tabular feature representations."
+    "description": "Zero-shot time-series forecasting built on TabPFN via tabular feature representations.",
+    "star_delta": 0
   },
   {
     "slug": "autogluon/tabarena",
@@ -140,7 +152,8 @@
     "paper_key": null,
     "paper_name": "",
     "paper_url": "",
-    "description": "Living benchmark for tabular machine learning comparing TFMs, gradient-boosted trees, and neural baselines."
+    "description": "Living benchmark for tabular machine learning comparing TFMs, gradient-boosted trees, and neural baselines.",
+    "star_delta": 0
   },
   {
     "slug": "PriorLabs/tabpfn-extensions",
@@ -151,7 +164,8 @@
     "paper_key": null,
     "paper_name": "",
     "paper_url": "",
-    "description": "Community extensions for TabPFN including post-hoc ensembling, interpretability, and adaptation utilities."
+    "description": "Community extensions for TabPFN including post-hoc ensembling, interpretability, and adaptation utilities.",
+    "star_delta": 0
   },
   {
     "slug": "layer6ai-labs/TabDPT-inference",
@@ -162,7 +176,8 @@
     "paper_key": null,
     "paper_name": "",
     "paper_url": "",
-    "description": "Inference code for TabDPT, a tabular foundation model pretrained with retrieval-based in-context learning on real data."
+    "description": "Inference code for TabDPT, a tabular foundation model pretrained with retrieval-based in-context learning on real data.",
+    "star_delta": 0
   },
   {
     "slug": "yandex-research/tabred",
@@ -173,7 +188,8 @@
     "paper_key": null,
     "paper_name": "",
     "paper_url": "",
-    "description": "Industry-grade tabular benchmark (ICLR 2025) featuring time-based splits to evaluate temporal distribution shift."
+    "description": "Industry-grade tabular benchmark (ICLR 2025) featuring time-based splits to evaluate temporal distribution shift.",
+    "star_delta": 0
   },
   {
     "slug": "online-ml/river",
@@ -184,7 +200,8 @@
     "paper_key": null,
     "paper_name": "",
     "paper_url": "",
-    "description": "Python library for online machine learning, concept drift detectors (ADWIN, KSWIN, Page-Hinkley), and prequential evaluation."
+    "description": "Python library for online machine learning, concept drift detectors (ADWIN, KSWIN, Page-Hinkley), and prequential evaluation.",
+    "star_delta": 0
   },
   {
     "slug": "Waikato/moa",
@@ -195,7 +212,8 @@
     "paper_key": null,
     "paper_name": "",
     "paper_url": "",
-    "description": "Massive Online Analysis framework in Java for evolving data stream mining, drift generators, and prequential benchmarks."
+    "description": "Massive Online Analysis framework in Java for evolving data stream mining, drift generators, and prequential benchmarks.",
+    "star_delta": 0
   },
   {
     "slug": "selimfirat/pysad",
@@ -206,7 +224,8 @@
     "paper_key": null,
     "paper_name": "",
     "paper_url": "",
-    "description": "Python framework for streaming anomaly detection with 50+ online univariate and multivariate detectors, drift handling, probability calibration, and prequential evaluation."
+    "description": "Python framework for streaming anomaly detection with 50+ online univariate and multivariate detectors, drift handling, probability calibration, and prequential evaluation.",
+    "star_delta": 0
   },
   {
     "slug": "adaptive-machine-learning/CapyMOA",
@@ -217,6 +236,7 @@
     "paper_key": null,
     "paper_name": "",
     "paper_url": "",
-    "description": "Python streaming ML library wrapping MOA and PyTorch models for prequential evaluation, drift handling, and continual stream learning."
+    "description": "Python streaming ML library wrapping MOA and PyTorch models for prequential evaluation, drift handling, and continual stream learning.",
+    "star_delta": 0
   }
 ]

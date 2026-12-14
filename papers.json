@@ -15,13 +15,14 @@
     "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
     "arxiv_id": "2502.16840",
     "doi": "10.1145/3770854.3780305",
-    "url": "https://arxiv.org/abs/2502.16840",
+    "url": "https://doi.org/10.1145/3770854.3780305",
     "pdf_url": "https://arxiv.org/pdf/2502.16840",
     "code_url": "",
     "category": "Streaming Adaptation & Bounded Context",
     "summary": "Uses a dual-buffer FIFO context policy for in-context learning on evolving data streams.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:2606.18677",
@@ -45,7 +46,8 @@
     "category": "Streaming Adaptation & Bounded Context",
     "summary": "Manages fixed-size context windows for TFMs operating on nonstationary data streams.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:2606.11473",
@@ -70,7 +72,8 @@
     "category": "Streaming Adaptation & Bounded Context",
     "summary": "Selects distributionally matched context batches to align support sets with shifting streams.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:2609.07956",
@@ -94,7 +97,8 @@
     "category": "Streaming Adaptation & Bounded Context",
     "summary": "Introduces hierarchical streaming inference to scale TFMs across continuous streams.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "doi:10.1109/jiot.2026.3720795",
@@ -117,13 +121,14 @@
     "venue": "IEEE Internet of Things Journal",
     "arxiv_id": null,
     "doi": "10.1109/jiot.2026.3720795",
-    "url": "https://patrick.holthaus.info/publications/Zhang2026b.pdf",
+    "url": "https://doi.org/10.1109/jiot.2026.3720795",
     "pdf_url": "https://patrick.holthaus.info/publications/Zhang2026b.pdf",
     "code_url": "",
     "category": "Streaming Adaptation & Bounded Context",
     "summary": "Combines a recent temporal anchor with NCA manifold retrieval under a fixed context budget on ambient-sensor streams.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:2610.05352",
@@ -150,7 +155,8 @@
     "category": "Streaming Adaptation & Bounded Context",
     "summary": "Evaluates TFMs under prequential streaming protocols and identifies latency and adaptation bottlenecks.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:2611.33325",
@@ -175,7 +181,8 @@
     "category": "Streaming Adaptation & Bounded Context",
     "summary": "Reuses KV-caches between drift events and triggers class-proportional refits via prequential error and online micro-clustering.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:2411.10634",
@@ -191,16 +198,17 @@
     "year": 2024,
     "citations": 77,
     "citations_per_year": 25.7,
-    "venue": "neural information processing systems",
+    "venue": "Advances in Neural Information Processing Systems",
     "arxiv_id": "2411.10634",
     "doi": "10.52202/079017-3134",
-    "url": "https://arxiv.org/abs/2411.10634",
+    "url": "https://doi.org/10.52202/079017-3134",
     "pdf_url": "https://arxiv.org/pdf/2411.10634",
     "code_url": "https://github.com/automl/Drift-Resilient_TabPFN",
     "category": "Concept Drift, Recurring Drift & Continual Learning",
     "summary": "Pretrains TabPFN on synthetic temporal shifts for zero-shot in-context adaptation without parameter updates.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:2512.11668",
@@ -224,7 +232,8 @@
     "category": "Concept Drift, Recurring Drift & Continual Learning",
     "summary": "Applies in-context learning with large tabular models to streaming continual learning without gradient updates.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:2505.04404",
@@ -250,7 +259,8 @@
     "category": "Concept Drift, Recurring Drift & Continual Learning",
     "summary": "Applies in-context adaptation to handle concept drift in learned database components over changing workloads.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:2512.03678",
@@ -263,16 +273,17 @@
     "year": 2025,
     "citations": 7,
     "citations_per_year": 3.5,
-    "venue": "neural information processing systems",
+    "venue": "Advances in Neural Information Processing Systems",
     "arxiv_id": "2512.03678",
     "doi": "10.52202/085713-5050",
-    "url": "https://arxiv.org/abs/2512.03678",
+    "url": "https://doi.org/10.52202/085713-5050",
     "pdf_url": "https://arxiv.org/pdf/2512.03678",
     "code_url": "https://github.com/LAMDA-Tabular/Tabular-Temporal-Modulation",
     "category": "Concept Drift, Recurring Drift & Continual Learning",
     "summary": "Modulates tabular representations at the feature level to track temporal shifts across sequential tables.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:2610.36585",
@@ -297,7 +308,8 @@
     "category": "Concept Drift, Recurring Drift & Continual Learning",
     "summary": "Uses a mixture of in-context experts to detect recurring concept drift and reuse prior context memories.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:2608.02845",
@@ -319,7 +331,8 @@
     "category": "Concept Drift, Recurring Drift & Continual Learning",
     "summary": "Formulates numerical optimization procedures for adapting tabular models under data drift.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "doi:10.1145/3858063.3858811",
@@ -340,7 +353,8 @@
     "category": "Distillation & Deployment Under Drift",
     "summary": "Distills TabICLv2 into CPU trees on five drifting fraud streams (96% gain retention, 107x batched speedup); target coverage beats forward-chained chronology 6:1 on BAF.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:2502.20260",
@@ -362,7 +376,8 @@
     "category": "Benchmarks, Generators & Theory",
     "summary": "Evaluates deep tabular models and TFMs under temporal shift and documents degradation relative to tree baselines.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:2602.20329",
@@ -386,7 +401,8 @@
     "category": "Benchmarks, Generators & Theory",
     "summary": "Generates synthetic drifting data streams from time-dependent structural causal models for benchmarking.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "doi:10.1016/j.imu.2026.101841",
@@ -414,7 +430,8 @@
     "category": "Benchmarks, Generators & Theory",
     "summary": "Benchmarks TabPFN, DR-TabPFN, XGBoost, and Adaptive Hoeffding Tree on 744,000 VIGITEL interviews (2006 to 2023) under population drift and feature dropout.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:2609.12136",
@@ -439,6 +456,7 @@
     "category": "Benchmarks, Generators & Theory",
     "summary": "Derives identifiability and projection walls for prequential adaptation of frozen TFMs and tests proxies on eight industrial streams.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   }
 ]

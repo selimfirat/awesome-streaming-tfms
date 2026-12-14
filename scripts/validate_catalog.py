@@ -47,7 +47,13 @@ def titles_match(catalog_title: str, arxiv_title: str) -> bool:
     ta = {w for w in na.split() if len(w) > 2}
     if not tc or not ta:
         return False
-    return (len(tc & ta) / max(len(tc), len(ta))) >= 0.72
+    overlap = len(tc & ta)
+    if (overlap / max(len(tc), len(ta))) >= 0.72:
+        return True
+    # Allow minor publisher edits (e.g. reordered/added function words) when >=85% of the shorter title is covered
+    if min(len(tc), len(ta)) >= 4 and (overlap / min(len(tc), len(ta))) >= 0.85 and (overlap / max(len(tc), len(ta))) >= 0.60:
+        return True
+    return False
 
 
 AI_TELL_PATTERNS = [

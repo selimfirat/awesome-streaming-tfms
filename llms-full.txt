@@ -13,7 +13,7 @@ Weekly-updated list of papers, benchmarks, and repositories on **Tabular Foundat
 
 ### In-context Learning of Evolving Data Streams with Tabular Foundational Models
 - Year: 2026 | Venue: ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) | Citations: 19 | arXiv: 2502.16840 | DOI: 10.1145/3770854.3780305 | Added: 2026-12-14
-- Paper URL: https://arxiv.org/abs/2502.16840
+- Paper URL: https://doi.org/10.1145/3770854.3780305
 - PDF URL: https://arxiv.org/pdf/2502.16840
 - Summary: Uses a dual-buffer FIFO context policy for in-context learning on evolving data streams.
 
@@ -38,7 +38,7 @@ Weekly-updated list of papers, benchmarks, and repositories on **Tabular Foundat
 
 ### Manifold-Aligned In-Context Learning: Hybrid Retrieval-Augmented Tabular Foundation Models for Ambient Intelligence
 - Year: 2026 | Venue: IEEE Internet of Things Journal | Citations: 0 | DOI: 10.1109/jiot.2026.3720795 | Added: 2026-12-14
-- Paper URL: https://patrick.holthaus.info/publications/Zhang2026b.pdf
+- Paper URL: https://doi.org/10.1109/jiot.2026.3720795
 - PDF URL: https://patrick.holthaus.info/publications/Zhang2026b.pdf
 - Summary: Combines a recent temporal anchor with NCA manifold retrieval under a fixed context budget on ambient-sensor streams.
 
@@ -58,8 +58,8 @@ Weekly-updated list of papers, benchmarks, and repositories on **Tabular Foundat
 ## Concept Drift, Recurring Drift & Continual Learning
 
 ### Drift-Resilient TabPFN: In-Context Learning Temporal Distribution Shifts on Tabular Data
-- Year: 2024 | Venue: neural information processing systems | Citations: 77 | arXiv: 2411.10634 | DOI: 10.52202/079017-3134 | Added: 2026-12-14
-- Paper URL: https://arxiv.org/abs/2411.10634
+- Year: 2024 | Venue: Advances in Neural Information Processing Systems | Citations: 77 | arXiv: 2411.10634 | DOI: 10.52202/079017-3134 | Added: 2026-12-14
+- Paper URL: https://doi.org/10.52202/079017-3134
 - PDF URL: https://arxiv.org/pdf/2411.10634
 - Code URL: https://github.com/automl/Drift-Resilient_TabPFN
 - Summary: Pretrains TabPFN on synthetic temporal shifts for zero-shot in-context adaptation without parameter updates.
@@ -79,8 +79,8 @@ Weekly-updated list of papers, benchmarks, and repositories on **Tabular Foundat
 - Summary: Applies in-context adaptation to handle concept drift in learned database components over changing workloads.
 
 ### Feature-aware Modulation for Learning from Temporal Tabular Data
-- Year: 2025 | Venue: neural information processing systems | Citations: 7 | arXiv: 2512.03678 | DOI: 10.52202/085713-5050 | Added: 2026-12-14
-- Paper URL: https://arxiv.org/abs/2512.03678
+- Year: 2025 | Venue: Advances in Neural Information Processing Systems | Citations: 7 | arXiv: 2512.03678 | DOI: 10.52202/085713-5050 | Added: 2026-12-14
+- Paper URL: https://doi.org/10.52202/085713-5050
 - PDF URL: https://arxiv.org/pdf/2512.03678
 - Code URL: https://github.com/LAMDA-Tabular/Tabular-Temporal-Modulation
 - Summary: Modulates tabular representations at the feature level to track temporal shifts across sequential tables.

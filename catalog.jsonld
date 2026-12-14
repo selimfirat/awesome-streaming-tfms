@@ -111,8 +111,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 19
       },
-      "url": "https://arxiv.org/abs/2502.16840",
-      "sameAs": "https://arxiv.org/abs/2502.16840",
+      "url": "https://doi.org/10.1145/3770854.3780305",
+      "sameAs": "https://doi.org/10.1145/3770854.3780305",
       "identifier": "https://doi.org/10.1145/3770854.3780305",
       "publication": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)"
     },
@@ -196,8 +196,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 0
       },
-      "url": "https://patrick.holthaus.info/publications/Zhang2026b.pdf",
-      "sameAs": "https://patrick.holthaus.info/publications/Zhang2026b.pdf",
+      "url": "https://doi.org/10.1109/jiot.2026.3720795",
+      "sameAs": "https://doi.org/10.1109/jiot.2026.3720795",
       "identifier": "https://doi.org/10.1109/jiot.2026.3720795",
       "publication": "IEEE Internet of Things Journal"
     },
@@ -260,10 +260,10 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 77
       },
-      "url": "https://arxiv.org/abs/2411.10634",
-      "sameAs": "https://arxiv.org/abs/2411.10634",
+      "url": "https://doi.org/10.52202/079017-3134",
+      "sameAs": "https://doi.org/10.52202/079017-3134",
       "identifier": "https://doi.org/10.52202/079017-3134",
-      "publication": "neural information processing systems",
+      "publication": "Advances in Neural Information Processing Systems",
       "codeRepository": "https://github.com/automl/Drift-Resilient_TabPFN"
     },
     {
@@ -326,10 +326,10 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 7
       },
-      "url": "https://arxiv.org/abs/2512.03678",
-      "sameAs": "https://arxiv.org/abs/2512.03678",
+      "url": "https://doi.org/10.52202/085713-5050",
+      "sameAs": "https://doi.org/10.52202/085713-5050",
       "identifier": "https://doi.org/10.52202/085713-5050",
-      "publication": "neural information processing systems",
+      "publication": "Advances in Neural Information Processing Systems",
       "codeRepository": "https://github.com/LAMDA-Tabular/Tabular-Temporal-Modulation"
     },
     {
